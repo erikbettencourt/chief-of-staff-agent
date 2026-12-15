@@ -73,6 +73,7 @@ If a call ends before the wrap-up, the row stays Open and the next session start
 8. When active projects get light, offer a couple of back-burner items to pick back up.
 9. Claude leads and keeps the pace. Follow a tangent that matters, then come back.
 10. A check-in is a call, so it ends with the wrap-up.
+
 <!-- module:relationships-checkin -->
 
 ## 5. The Queue

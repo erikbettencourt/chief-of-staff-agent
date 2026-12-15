@@ -37,14 +37,27 @@ Setup also writes your Working Agreement (the rulebook), Project rules, a System
 
 ## Quick start
 
-You need a Claude account with Claude Code and the Notion connector. Setup takes about fifteen minutes.
+Setup takes about fifteen minutes, most of it answering questions.
+
+**You need:**
+- A paid Claude plan (Pro or above), since the hourly worker runs as a scheduled task.
+- Claude Code installed.
+- A Notion account.
+
+**Steps:**
 
 1. Clone this repo and open it in Claude Code.
-2. Connect Notion if you haven't already (the Notion MCP server or connector).
+2. Connect Notion. In your terminal, run:
+
+   ```
+   claude mcp add --transport http --scope user notion https://mcp.notion.com/mcp
+   ```
+
+   Then type `/mcp` in Claude Code, pick notion and sign in. `--scope user` makes Notion available in every folder, not only this one.
 3. Say "set up my Second Brain".
-4. Answer the questions. Claude builds everything under one new Notion page.
-5. Paste the project instructions from your new Setup page into a Claude Project.
-6. Approve the hourly worker task, or create it from the prompt on the Setup page.
+4. Answer the questions. Claude builds everything under one new Notion page and checks that it all works.
+5. Create a Claude Project, paste in the project instructions from your new Setup page, and connect Notion to it.
+6. Create the hourly worker as a cloud scheduled task, at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` in Claude Code. Set it to run every hour, add the Notion connector, and paste the worker prompt from the Setup page. Claude offers to do this step for you when it can.
 7. Open your Claude Project and say "I'm here" for your first check-in.
 
 To add a module later, open the repo again and say "add the Relationships module" or "add the Journal module".

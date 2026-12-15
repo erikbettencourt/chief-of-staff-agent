@@ -8,7 +8,7 @@ Kept as small as possible. For the core alone it's four things.
 
 | Step | Why only the person can do it |
 | --- | --- |
-| Have a Claude account with Claude Code | It's their account |
+| Have a paid Claude plan (Pro or above) with Claude Code | It's their account, and scheduled tasks need a paid plan |
 | Connect Notion | Sign-in and page access are theirs to grant |
 | Paste the project instructions into a Claude Project | Claude can't edit project settings |
 | Approve the hourly worker task, or create it from the prompt | Scheduled tasks need the person's approval |

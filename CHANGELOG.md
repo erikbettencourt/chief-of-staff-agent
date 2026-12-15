@@ -9,3 +9,4 @@ First release.
 - Four roles in one rulebook: chief of staff, hourly worker, project manager and reviewer.
 - Two optional modules: Journal and Relationships.
 - No sample data. The setup questions fill everything in.
+- Tested end to end on a scratch Notion workspace page, with both modules.

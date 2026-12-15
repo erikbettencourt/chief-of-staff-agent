@@ -23,7 +23,7 @@ Files you use, all relative to the repo root:
 
 ## 0. Check the connection
 
-Look for the Notion MCP tools (search, fetch, create pages, create database). If they're missing, tell the person to connect Notion in Claude Code and run this again, then stop.
+Look for the Notion MCP tools (search, fetch, create pages, create database). If they're missing, give the person the command from the README, `claude mcp add --transport http --scope user notion https://mcp.notion.com/mcp`, tell them to type `/mcp` and sign in, and ask them to run setup again. Then stop.
 
 Search Notion for an existing "Working Agreement" page with a "chief-of-staff-agent" changelog line. If one exists, this is not a first setup: ask whether they want to add a module (go to "Adding a module") or start over under a new home page.
 
@@ -52,7 +52,7 @@ Follow the order in `core/stores.md`.
 2. Create the five databases at the top level of the home page, in order: Projects, Queue, Artifacts, Decisions, Call Notes. Use the exact fields and options in `stores.md`. Give each database a one-line description. Add the Final view to Artifacts.
 3. Create the pages: Working Agreement, Project rules, System map, Briefing, Briefing archive, Voice and copy pass, Setup.
 4. Set up the to-do section: a heading "From Claude" on their existing to-do page, or a new To-dos page under home with that heading.
-5. Write the home page body: links to the Briefing first, then the to-do section, then everything else.
+5. Write the home page body at the top of the page, above the databases and pages Notion lists there: links to the Briefing first, then the to-do section, then everything else.
 
 Record the URL of every store and page as you create it. You need them for the links.
 
@@ -87,7 +87,7 @@ For the Relationships formula, Next due is Last reached out plus the cadence (7,
 Tell the person, in two short lines, what to do now:
 
 1. **Claude Project.** Create a Claude Project, paste the first block from the Setup page into its instructions, and connect Notion to it.
-2. **Hourly worker.** The worker must be a Claude Code scheduled task that runs hourly. If you can create a Claude Code scheduled task yourself and confirm that's what you're creating, offer to create it with the worker prompt and wait for their approval. If you can't confirm it, say so and point them to the second block on the Setup page to create the task themselves.
+2. **Hourly worker.** The worker must be a cloud Claude Code scheduled task (claude.ai/code/routines, or `/schedule` in Claude Code) that runs hourly with the Notion connector. Never a session `/loop`, which stops when the session ends. If you can create a Claude Code scheduled task yourself and confirm that's what you're creating, offer to create it with the worker prompt and wait for their approval. If you can't confirm it, say so and point them to the second block on the Setup page to create the task themselves.
 
 ## 6. Dry run
 
