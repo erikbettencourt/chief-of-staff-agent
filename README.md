@@ -9,10 +9,10 @@ Open this repo in Claude Code, say "set up my Second Brain", answer a few questi
 The system runs as one loop, and every part of it is a plain rule in a rulebook you own.
 
 - **Capture.** Every call or chat gets a row in Call Notes. Claude collects loose notes and doesn't act mid-conversation, unless you say "do it now".
-- **Wrap-up.** At the end, each note becomes a Queue item, a decision, a to-do, a project note or nothing. Claude reads the new Queue items back and you give one yes for the batch.
+- **Wrap-up.** At the end, each note becomes a Queue item, a decision, an Inbox item, a project note or nothing. Claude reads the new Queue items back and you give one yes for the batch.
 - **Queue.** Nothing becomes Approved work without your yes. Approved means "do it now", so there's no scheduling of phases on your behalf.
 - **Hourly worker.** A Claude Code scheduled task works every Approved item, oldest first, and saves each result as an Artifact marked Needs review.
-- **Project manager.** Runs inside the worker. It keeps every project's next step current, flags projects that stall, holds to-dos you can't do yet and sorts what reaches you, so your list stays short.
+- **Project manager.** Runs inside the worker. It keeps every project's next step current, flags projects that stall, holds items you can't act on yet and sorts what reaches you, so your Inbox stays short.
 - **Reviewer.** Also runs inside the worker. It checks each piece against your rules and past feedback before you see it, and sends it back for a fix up to three times on its own.
 - **Briefing.** The worker rewrites one page each run: what moved, what needs you and what to talk through next.
 - **Check-ins.** Say "I'm here". Claude reads the Briefing and the latest notes first, says how many things there are, then takes them one at a time.
@@ -20,7 +20,7 @@ The system runs as one loop, and every part of it is a plain rule in a rulebook 
 
 ## What setup builds
 
-The core is six pieces, and two optional modules add to it without changing it.
+The core is seven pieces, and two optional modules add to it without changing it.
 
 | Piece | Kind | What it holds |
 | --- | --- | --- |
@@ -30,10 +30,11 @@ The core is six pieces, and two optional modules add to it without changing it.
 | Decisions | Database | What you decided, so nobody asks twice |
 | Call Notes | Database | One row per conversation, the scratchpad |
 | Briefing | Page | What moved and what needs you |
+| Inbox | Page | Only what Claude needs you to look at |
 | Journal | Module | Brain dumps and journal entries, cleaned up |
 | Relationships | Module | People you want to stay in touch with, and a light nudge every two weeks |
 
-Setup also writes your Working Agreement (the rulebook), Project rules, a System map, a copy pass, a to-do section and a Setup page with two blocks to paste. The full list with every field is in [core/stores.md](core/stores.md).
+Setup also writes your Working Agreement (the rulebook), Project rules, a System map, a copy pass and a Setup page with two blocks to paste. The full list with every field is in [core/stores.md](core/stores.md).
 
 ## Quick start
 

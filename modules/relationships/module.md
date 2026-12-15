@@ -6,7 +6,7 @@ A light touch for staying in touch with people. Claude logs contact on its own w
 
 - Check-ins and the wrap-up (Working Agreement sections 3 and 4).
 - Call Notes, read only, to spot contact that clearly happened.
-- The to-do list, for an outreach to-do when the person wants one.
+- The Inbox, for an outreach reminder when the person wants one.
 - The Journal module, if installed, read only.
 
 ## What it creates
@@ -58,7 +58,7 @@ Slot `module:relationships-sync` (Working Agreement section 7):
 Slot `module:relationships-outreach` (Working Agreement section 8):
 
 ```
-- **Outreach, light touch.** Contact is logged automatically where it's clear: when {{NAME}} mentions talking to, seeing or texting someone, when Claude drafts a message for a named person, and from new Call Notes rows and Journal entries (read only). Log it in [Outreach]({{link:Outreach}}) and set Last reached out. Every two weeks, at the end of a check-in, ask "Have you reached out to [name]?" about up to three people whose cadence has come round with nothing logged, one at a time, and wait for the answer. Yes: ask a couple of questions about how it went or what's planned, then update their row. No: ask whether to add reaching out as a to-do. Between asks, say nothing about outreach. {{NAME}} can skip, hold, move or drop anyone with a word. Skip anyone with Status Natural, No cadence or On hold. Never message anyone.
+- **Outreach, light touch.** Contact is logged automatically where it's clear: when {{NAME}} mentions talking to, seeing or texting someone, when Claude drafts a message for a named person, and from new Call Notes rows and Journal entries (read only). Log it in [Outreach]({{link:Outreach}}) and set Last reached out. Every two weeks, at the end of a check-in, ask "Have you reached out to [name]?" about up to three people whose cadence has come round with nothing logged, one at a time, and wait for the answer. Yes: ask a couple of questions about how it went or what's planned, then update their row. No: ask whether to add reaching out to the Inbox. Between asks, say nothing about outreach. {{NAME}} can skip, hold, move or drop anyone with a word. Skip anyone with Status Natural, No cadence or On hold. Never message anyone.
 ```
 
 Slot `module:where` (Working Agreement section 12):
