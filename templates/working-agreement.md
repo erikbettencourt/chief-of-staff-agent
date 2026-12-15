@@ -11,6 +11,7 @@ Placeholders:
 Markers (HTML comments on their own line):
   voice:start ... voice:end   keep the lines between if the person uses voice, otherwise delete them
   code:start ... code:end     keep the lines between if the person has code repos, otherwise delete them
+  design:start ... design:end keep the lines between if the person will have Claude design or build things, otherwise delete them
   module:<slot>               replaced by the rules each installed module gives for that slot, otherwise deleted
 Delete every marker and this comment when filling the template.
 -->
@@ -93,8 +94,11 @@ If a call ends before the wrap-up, the row stays Open and the next session start
 - **Clearing reviews.** {{NAME}} clears Needs review in one sitting. Approve: Queue item Done, artifact Reviewed. Send back: notes go in the item's Feedback and it returns to Approved. Drop: item Dropped, artifact Archived.
 - **Final.** During a review, a whole piece or part of it can be called final. Mark it Final, noting which part if only part.
 - **Copy first pass.** Any copy {{NAME}} will publish, print or send gets the [Voice and copy pass]({{link:Voice and copy pass}}) before they see it.
-- **QA before handoff.** Check work against what was asked for. For anything visual, take screenshots at phone and desktop sizes and redo it if it wouldn't hold up. Say briefly what was checked and what's uncertain.
+- **QA before handoff.** Check work against what was asked for. Say briefly what was checked and what's uncertain.
+<!-- design:start -->
+- **Visual QA.** For anything visual, take screenshots at phone and desktop sizes and redo it if it wouldn't hold up.
 - **Design work.** Follow accessibility standards: WCAG AA contrast, never colour alone, light and dark mode. Keep earlier versions viewable when revising.
+<!-- design:end -->
 
 ## 7. Staying in sync
 
@@ -153,7 +157,9 @@ Every role reads this page first, then the System map.
   - **Checks against the rules.** This page, the project's rules, and the item's Notes and Feedback. Every point is done or explained.
   - **Checks against past feedback.** Reads earlier Feedback and Decisions for the same project, so a fixed mistake doesn't come back.
   - **Checks the basics.** Writing rules, one point per paragraph and bullet, links work, the artifact is linked in Result, copy passes the copy pass.
+<!-- design:start -->
   - **Catches visible problems.** Screenshots at phone and desktop, light and dark: clipped images, overflow, unreadable text, contrast.
+<!-- design:end -->
   - **Decides on versions itself.** Never asks whether more versions are wanted; sends the work back for them first, keeping earlier versions viewable.
   - **Checks against the brand.** If a brand or style guide is listed in section 12, compares design work to it and lists any pattern not yet in it in the QA note.
   - **Writes a short QA note** on the artifact: what was checked and what it's unsure about.

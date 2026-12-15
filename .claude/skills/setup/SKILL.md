@@ -29,15 +29,16 @@ Search Notion for an existing "Working Agreement" page with a "chief-of-staff-ag
 
 ## 1. Ask the setup questions
 
-There are seven. Ask them one at a time.
+There are eight. Ask them one at a time.
 
 1. **Name.** "What should I call you?"
 2. **Time zone.** "What time zone are you in?"
 3. **Home.** "Where in Notion should I build this? I can make a new top-level page called Second Brain, or put it under a page you name." Default: a new page called Second Brain.
 4. **Voice.** "Will you talk to me by voice, or mostly type?"
-5. **Writing.** "Any rules for how I write for you? For example words or punctuation you never want, or how you like to sound." Also ask them to describe their voice in a sentence or two, for the copy pass. "None" is fine.
-6. **Keep out.** "Is there any workspace, repo or system I should never touch, like an employer's?" "None" is fine.
-7. **Features.** "There are two optional features. Journal saves journal entries and brain dumps. Relationships logs when you're in touch with people and nudges you every two weeks about anyone you've meant to reach out to. Want either, both, or neither for now?"
+5. **Design.** "I can also design and build things for you, like screens, pages, prototypes and small sites. Will you use me for that? If so, I'll check visual work at phone and desktop sizes, in light and dark mode, and for contrast before you see it."
+6. **Writing.** "Any rules for how I write for you? For example words or punctuation you never want, or how you like to sound." Also ask them to describe their voice in a sentence or two, for the copy pass. "None" is fine.
+7. **Keep out.** "Is there any workspace, repo or system I should never touch, like an employer's?" "None" is fine.
+8. **Features.** "There are two optional features. Journal saves journal entries and brain dumps. Relationships logs when you're in touch with people and nudges you every two weeks about anyone you've meant to reach out to. Want either, both, or neither for now?"
 
 Also ask, only if it applies: "Do you have code repos you'd like me to work in?" Ask it when they mention code, GitHub or building things.
 
@@ -63,7 +64,7 @@ For each template in `templates/`:
 3. `{{WRITING_RULES}}`: their writing rules as indented sub-bullets, or "  - None yet. Rules are added here with {{NAME}}'s yes." with the name filled in.
 4. `{{VOICE_NOTES}}`: their description of their voice as bullets, or "Not described yet. Claude adds notes here as {{NAME}} gives feedback."
 5. `{{SEPARATE_SYSTEMS}}`: their answer, or "None."
-6. Markers: keep or delete the voice and code blocks per their answers, and replace each `module:<slot>` marker with the installed modules' rules for that slot (section 4). Delete every leftover marker and the template's header comment.
+6. Markers: keep or delete the voice, design and code blocks per their answers, and replace each `module:<slot>` marker with the installed modules' rules for that slot (section 4). Delete every leftover marker and the template's header comment.
 7. Write the result into the matching Notion page, converting to Notion's Markdown.
 
 The project instructions and worker prompt go onto the Setup page as two separate code blocks, each with a one-line heading saying where to paste it.
