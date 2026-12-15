@@ -26,7 +26,7 @@ Everything else.
 | System map | Read second by every session |
 | Briefing and Briefing archive | Check-ins read it; the worker writes it |
 | Voice and copy pass | The reviewer's first pass on copy |
-| To-do section | Review to-dos and the screen test |
+| Inbox | Review items and the screen test |
 | Setup page | The two blocks the person pastes |
 | Dry run | Proves every piece can be read and written |
 

@@ -29,16 +29,15 @@ Search Notion for an existing "Working Agreement" page with a "chief-of-staff-ag
 
 ## 1. Ask the setup questions
 
-There are eight. Ask them one at a time.
+There are seven. Ask them one at a time.
 
 1. **Name.** "What should I call you?"
 2. **Time zone.** "What time zone are you in?"
 3. **Home.** "Where in Notion should I build this? I can make a new top-level page called Second Brain, or put it under a page you name." Default: a new page called Second Brain.
-4. **To-dos.** "Do you already keep a to-do page in Notion? If so, I'll add a section there for things I need from you. If not, I'll make one."
-5. **Voice.** "Will you talk to me by voice, or mostly type?"
-6. **Writing.** "Any rules for how I write for you? For example words or punctuation you never want, or how you like to sound." Also ask them to describe their voice in a sentence or two, for the copy pass. "None" is fine.
-7. **Keep out.** "Is there any workspace, repo or system I should never touch, like an employer's?" "None" is fine.
-8. **Features.** "There are two optional features. Journal saves journal entries and brain dumps. Relationships logs when you're in touch with people and nudges you every two weeks about anyone you've meant to reach out to. Want either, both, or neither for now?"
+4. **Voice.** "Will you talk to me by voice, or mostly type?"
+5. **Writing.** "Any rules for how I write for you? For example words or punctuation you never want, or how you like to sound." Also ask them to describe their voice in a sentence or two, for the copy pass. "None" is fine.
+6. **Keep out.** "Is there any workspace, repo or system I should never touch, like an employer's?" "None" is fine.
+7. **Features.** "There are two optional features. Journal saves journal entries and brain dumps. Relationships logs when you're in touch with people and nudges you every two weeks about anyone you've meant to reach out to. Want either, both, or neither for now?"
 
 Also ask, only if it applies: "Do you have code repos you'd like me to work in?" Ask it when they mention code, GitHub or building things.
 
@@ -50,9 +49,8 @@ Follow the order in `core/stores.md`.
 
 1. Create the home page (or use the page they named).
 2. Create the five databases at the top level of the home page, in order: Projects, Queue, Artifacts, Decisions, Call Notes. Use the exact fields and options in `stores.md`. Give each database a one-line description. Add the Final view to Artifacts.
-3. Create the pages: Working Agreement, Project rules, System map, Briefing, Briefing archive, Voice and copy pass, Setup.
-4. Set up the to-do section: a heading "From Claude" on their existing to-do page, or a new To-dos page under home with that heading.
-5. Write the home page body at the top of the page, above the databases and pages Notion lists there: links to the Briefing first, then the to-do section, then everything else.
+3. Create the pages: Working Agreement, Project rules, System map, Briefing, Briefing archive, Inbox, Voice and copy pass, Setup. The Inbox is its own page under home, never a section of the person's own to-do list, so review items don't mix with their tasks.
+4. Write the home page body at the top of the page, above the databases and pages Notion lists there: links to the Briefing first, then the Inbox, then everything else.
 
 Record the URL of every store and page as you create it. You need them for the links.
 
@@ -60,7 +58,7 @@ Record the URL of every store and page as you create it. You need them for the l
 
 For each template in `templates/`:
 
-1. Replace `{{NAME}}`, `{{TIMEZONE}}`, `{{TODAY}}` and `{{TODO_PAGE}}` with their answers and the to-do section's link.
+1. Replace `{{NAME}}`, `{{TIMEZONE}}`, `{{TODAY}}` and `{{INBOX_PAGE}}` with their answers and the Inbox page's link.
 2. Replace each `{{link:Name}}` with the URL of the store or page with that name.
 3. `{{WRITING_RULES}}`: their writing rules as indented sub-bullets, or "  - None yet. Rules are added here with {{NAME}}'s yes." with the name filled in.
 4. `{{VOICE_NOTES}}`: their description of their voice as bullets, or "Not described yet. Claude adds notes here as {{NAME}} gives feedback."

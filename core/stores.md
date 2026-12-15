@@ -93,6 +93,6 @@ Create these after the databases, so their links resolve. Each one starts from a
 | System map | `templates/system-map.md` | Lists the worker and any module jobs. |
 | Briefing | `templates/briefing.md` | The worker rewrites it each run. |
 | Voice and copy pass | `templates/copy-pass.md` | The reviewer's first pass on any copy. |
-| To-dos | none | A section titled "From Claude" on the person's existing to-do page, or a new page with that one section. |
+| Inbox | none | A page of checkbox items: only what Claude needs the person to look at. Always its own page, kept apart from the person's own to-dos. |
 | Setup | none | Holds the two blocks to paste: project instructions and the worker prompt. |
 | Briefing archive | none | Older worker logs move here. |
