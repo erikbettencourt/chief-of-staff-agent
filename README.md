@@ -14,6 +14,7 @@ The system runs as one loop, and every part of it is a plain rule in a rulebook 
 - **Hourly worker.** A Claude Code scheduled task works every Approved item, oldest first, and saves each result as an Artifact marked Needs review.
 - **Project manager.** Runs inside the worker. It keeps every project's next step current, flags projects that stall, holds items you can't act on yet and sorts what reaches you, so your Inbox stays short.
 - **Reviewer.** Also runs inside the worker. It checks each piece against your rules and past feedback before you see it, and sends it back for a fix up to three times on its own.
+- **Design and builds.** Claude can also design and build things for you, like screens, pages, prototypes and small sites. Say so at setup and the reviewer checks visual work at phone and desktop sizes, in light and dark mode, before you see it.
 - **Briefing.** The worker rewrites one page each run: what moved, what needs you and what to talk through next.
 - **Check-ins.** Say "I'm here". Claude reads the Briefing and the latest notes first, says how many things there are, then takes them one at a time.
 - **Review.** You clear Needs review in one sitting with three outcomes: approve, send back with notes, or drop.

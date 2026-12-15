@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Design checks are now optional. Setup asks whether you'll have Claude design or build things, which also tells you it can. The visual QA, accessibility and screenshot review rules are added only if you say yes.
+
 ## v0.1.0
 
 First release.
