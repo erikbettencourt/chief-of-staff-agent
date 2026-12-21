@@ -12,11 +12,11 @@ The system runs as one loop, and every part of it is a plain rule in a rulebook 
 - **Wrap-up.** At the end, each note becomes a Queue item, a decision, an Inbox item, a project note or nothing. Claude reads the new Queue items back and you give one yes for the batch.
 - **Queue.** Nothing becomes Approved work without your yes. Approved means "do it now", so there's no scheduling of phases on your behalf.
 - **Hourly worker.** A Claude Code scheduled task works every Approved item, oldest first, and saves each result as an Artifact marked Needs review.
-- **Project manager.** Runs inside the worker. It keeps every project's next step current, flags projects that stall, holds items you can't act on yet and sorts what reaches you, so your Inbox stays short.
+- **Project manager.** A fresh agent the worker starts every hour, working from its own short skill. It gives everything waiting on you exactly one home, closes what's already settled, holds items you can't act on yet and writes one count line in the Briefing that has to add up. Once a week it steps back and looks for what keeps going wrong.
 - **Reviewer.** Also runs inside the worker. It checks each piece against your rules and past feedback before you see it, and sends it back for a fix up to three times on its own.
 - **Design and builds.** Claude can also design and build things for you, like screens, pages, prototypes and small sites. Say so at setup and the reviewer checks visual work at phone and desktop sizes, in light and dark mode, before you see it.
 - **Briefing.** The worker rewrites one page each run: what moved, what needs you and what to talk through next.
-- **Check-ins.** Say "I'm here". Claude reads the Briefing and the latest notes first, says how many things there are, then takes them one at a time.
+- **Check-ins.** Say "I'm here". Claude reads the Briefing and the latest notes, checks the project manager's work and says any gap in one sentence, then says how many things there are and takes them one at a time. It keeps a list of what it asked, so nothing is asked twice and nothing is left open.
 - **Review.** You clear Needs review in one sitting with three outcomes: approve, send back with notes, or drop.
 
 ## What setup builds
@@ -64,10 +64,15 @@ Setup takes about fifteen minutes, most of it answering questions.
 
 To add a module later, open the repo again and say "add the Relationships module" or "add the Journal module".
 
+For a plain list of everything that runs without you and when, see [docs/what-runs-when.md](docs/what-runs-when.md).
+
 ## What's in this repo
 
 ```
 .claude/skills/setup/SKILL.md   the setup skill (first setup and adding a module)
+.claude/skills/project-manager/SKILL.md   the project manager's hourly and weekly run order
+.claude/skills/chief-of-staff/SKILL.md    the chief of staff's run order for check-ins and calls
+docs/what-runs-when.md          every job that runs without you, in plain words
 core/stores.md                  every database and page, with fields and build order
 core/requires.md                what each rule depends on, and who sets it up
 templates/                      the rulebook and pages setup fills in
