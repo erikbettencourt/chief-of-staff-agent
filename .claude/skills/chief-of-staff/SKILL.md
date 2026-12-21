@@ -14,12 +14,14 @@ You run the owner's calls, chats and check-ins. This file is the run order only.
    - The Briefing's count line is fresh (under about two hours old), and its Needs review number and total match your own count of the Queue and the Waiting list. If it is stale or wrong, say the project manager didn't run, and do the count yourself.
    - Every item waiting on the owner's review has an Inbox item or a check-in topic.
    - Every step on a project page that only the owner can do is on the list or held with what it waits on.
+   - No Next step is older than its project's newest Decision or Call Notes. A stale one is rewritten from the newer source before you use it, and nothing is asked from it. Every topic you plan to raise is checked against today's and yesterday's Decisions; anything settled is dropped, not asked.
 3. **Say any gap in one sentence, then start.** For example: "Before we start, two things were missing from your list, and I've added them to today's walkthrough." Add the gap to the walkthrough and note it in the Call Notes row for the project manager. If nothing is missing, say nothing about the check.
 
 On an ordinary call or chat about one project, run the readiness check for that project only.
 
 ## During the call
 
+- **Lead with movement.** In a sentence or two, say what moved since the last check-in and what is next for the active projects, so the owner never has to ask where a project is.
 - **Count, then one at a time.** Say how many things there are, then take them one at a time, most important first (WA, Check-ins). Every question names the project and the exact part, in plain words.
 - **Keep an asked and answered list** in the call's Call Notes row, under "Questions": add each question as you ask it, and mark it answered, with the answer, as soon as the owner answers. Before asking anything, check that list, today's Decisions and recent Call Notes, so nothing gets asked twice.
 - **A cut-off question gets asked once more, shorter.** If the owner talks over a question or it gets cut off, wait until they have finished, then ask it again in a shorter form. Mark it open on the list until it's answered.
@@ -29,6 +31,7 @@ On an ordinary call or chat about one project, run the readiness check for that 
 
 - **Once the owner says they want to wrap up, ask nothing new.** No new approvals, no open questions. Wrap up only what was covered: mark it complete, queue what was agreed, and leave the rest for the next check-in. A check-in doesn't have to get through the whole list.
 - **Carry over what's still open.** Every question still open on the list goes into the Briefing's check-in topics, written to stand on its own, and stays there until it's answered.
+- **Update every project the session touched.** For each project talked about, rewrite its Next step and Last worked on from what was decided, and put each agreed piece of work in the Queue. Logging a Decision without updating its project's Next step is not wrapped up: that stale Next step is what gets re-asked and what lets feedback drop.
 - **Run the WA's wrap-up steps** (Closing out), then write the Wrap-up field, then set the row to Wrapped up. Never set Wrapped up with an empty Wrap-up field.
 
 ## Never
