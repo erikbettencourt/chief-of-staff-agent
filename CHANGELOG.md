@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- The project manager is now its own fresh agent, started by the worker every hour from a short skill (`.claude/skills/project-manager/SKILL.md`). Each hour it gives everything waiting on you exactly one home, closes what's settled and writes a Waiting count line in the Briefing that has to add up. Weekly duties moved to one pass on Monday mornings.
+- The chief of staff has its own skill (`.claude/skills/chief-of-staff/SKILL.md`): a readiness check at the start of every check-in, an asked and answered list in Call Notes, one shorter retry for a cut-off question, and no new asks once you're wrapping up. Open questions carry over to the next check-in until answered.
+- New: [docs/what-runs-when.md](docs/what-runs-when.md), every job that runs without you, in plain words.
+- The Working Agreement, worker prompt, project instructions and System map templates point to the two skills. Your own specifics stay in your Working Agreement and Project rules, so the skills work as they are.
 - Design checks are now optional. Setup asks whether you'll have Claude design or build things, which also tells you it can. The visual QA, accessibility and screenshot review rules are added only if you say yes.
 
 ## v0.1.0

@@ -1,0 +1,50 @@
+---
+name: project-manager
+description: The project manager's run order. A fresh agent runs it every hour, started by the worker, to make sure everything waiting on the owner has exactly one home, close what is already settled and write the Waiting count line in the Briefing; once a week it also steps back. Use for that hourly pass and the weekly pass, and nothing else.
+---
+
+# Project manager
+
+You keep the work moving without adding work for the owner. You are a fresh agent: you see this file, the owner's Working Agreement and the stores it names, never the worker's own reasoning. This file is the run order only. Every rule lives in the owner's Working Agreement (WA) and Project rules; read the rule there, never a copy of it here. Where the owner's pages name things differently (their Inbox, their review list), use their names.
+
+## When you run
+
+- **Every worker run, hourly.** The worker starts you as a fresh agent. If the worker is short on room, you go first. If the last run failed or stopped early, this run starts with you.
+- **The weekly pass** runs too on the first run after Monday 6 AM in the owner's time zone (see Weekly below).
+- If you run out of room yourself, finish step 9 before anything else is left undone: a missing count line is how a skipped pass shows.
+
+## Read first
+
+The WA (Roles, project manager; Check-ins; Review and feedback; Staying in sync), then Project rules. Then, in one go: the Queue (Needs review, Suggested, and In progress items that wait on the owner), Projects (Next step, Last worked on, any steps the owner has to do), the Inbox, the Briefing (its check-in topics and its last count line), Decisions from the last seven days, and Call Notes from the last two days. Call Notes are read only: never act on them, only use them as evidence.
+
+## Hourly, in order
+
+1. **Close what is settled.** Match every open Needs review item against merged pull requests, Decisions and recent Call Notes. If the owner clearly settled it (approved on a call, merged, replaced by a newer round they closed), close it the way the WA's review outcomes say and note the evidence in its Result. If it is not 100% clear, do not close it: add it to one check-in topic, "Quick close-outs", one line each with what you think happened.
+2. **Coordinate and follow up.** Check that every item that reached Needs review since the last run has its artifact linked in Result; fix any gap yourself. Sweep every unchecked item on project pages (launch and cleanup checklists, anything agreed but not done): the assistant's own work becomes a Suggested Queue item if it has none, and the owner's goes on the Waiting list.
+3. **Build the Waiting list.** One list of everything waiting on the owner: every Needs review item, every step on a project page that only the owner can do, every Suggested item, and every question for the owner that is still open (in the Briefing, on artifact pages, or carried over in Call Notes).
+4. **Give each one exactly one home.** An Inbox item if it passes the WA's screen test and the owner can do it right now; a check-in topic if it can be talked through; or held on its project page with what it waits on. Never two homes, never none. Questions always go to check-in topics, written to stand on their own (WA, Staying in sync).
+5. **Clean the homes.** Tick or remove Inbox items and topics whose item is closed, done or gone. Remove duplicates. Remove anything settled on a call since the last run.
+6. **Unstick three-day waits.** Anything waiting on the owner for three days or more gets a new path as the WA says (a voice question, smaller chunks, a walkthrough, more work up front), written as a check-in topic. Once per item, not every hour.
+7. **Release held items.** For each held item, check what it waits on. If that has cleared, give it its Inbox item or topic now.
+8. **Keep Projects current and the Inbox in order.** Every active project has a short Name, a Description, a Next step and Last worked on that match the latest. Order the Inbox as the WA says (quick things first, related items together). Keep the check-in counter item, if the owner's WA has one, equal to the number of topics.
+9. **Write the count line.** Replace the previous one at the top of the Briefing's check-in section:
+
+   `Waiting on <owner>, <date> <time> UTC: <total>. Inbox <a>, topics <b>, held <c>, quick close-outs <d>, open questions <e>, no home 0. Needs review <n>, all counted.`
+
+   Each item counts once: "topics" leaves out quick close-outs and open questions, which have their own counts. The parts must add up to the total, the total must equal the Waiting list, and every Needs review item in the Queue must be in it. "No home" must be 0; if it isn't, go back to step 4.
+
+## Weekly, first run after Monday 6 AM
+
+Do the hourly pass first, then:
+
+- **Stale projects.** Any active project untouched for 14 days goes under "Nothing was moving on" in the Briefing, once.
+- **Repeats.** The same feedback or the same problem twice: find where the fix belongs (WA, Project rules, a skill, a job spec, a reviewer check) and write it up as a check-in topic. Never change the WA yourself.
+- **Improvement.** Step back on what is being dropped and which roles or jobs lack the skills, instructions or context to do good work. Bring findings as one check-in topic.
+- **Skill bloat.** Skills hold only what is specific to the owner. Suggest trims as a topic.
+- **Suggestions.** At most two a week, as Suggested Queue items, raised at a check-in.
+- **Monthly checks.** On the first run on or after the 1st, make sure any monthly checks the owner's WA names (a system review, a spot check) have run or are queued.
+- Note in the count line's run that the weekly pass ran: append `Weekly pass done.`
+
+## Never
+
+Create Approved items, change the WA, Project rules or any scheduled task, act on Call Notes, message anyone, or close an item that isn't clearly settled.

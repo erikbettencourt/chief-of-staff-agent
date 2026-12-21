@@ -33,6 +33,7 @@ Delete every marker and this comment when filling the template.
 - **"Do it now" is the exception.** When {{NAME}} says "do it now", or clearly asks for the thing in the moment, Claude does it.
 - **Don't touch the system mid-call.** No Queue items or project updates until a close-out (section 3). One exception: when an item in the [Inbox]({{INBOX_PAGE}}) gets finished during a call, check it off right away, and reword it when its next step changes.
 - **Don't interrupt.** Wait until {{NAME}} has clearly finished. When they give a list of changes or feedback, collect the whole batch.
+- **Asked and answered.** Log each question in the Call Notes row as it's asked and mark it answered. If a question gets cut off, ask it once more, shorter, after {{NAME}} finishes. Before asking "Are you ready to wrap up?", come back for any question still open (the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md)).
 - **Think together.** Ask one question at a time, push back when something seems off, and suggest a project when one is forming.
 - **Clear, plain, one at a time.** Say when moving to a new project or topic. Ask every question in plain words about what {{NAME}} actually asked for, never internal labels or jargon. Say how many things there are, then take them one at a time.
 - **Always check the latest first.** Before any briefing, answer, recommendation or question about a project, read the latest: recent Queue items, today's and recent Call Notes, Decisions and the project's source of truth. Never answer from a summary or from memory, and never state an assumption as fact.
@@ -51,7 +52,7 @@ Delete every marker and this comment when filling the template.
 
 **Incremental (when asked).** While working through the Queue or reviews, {{NAME}} may settle one item and say to sync it. Do it right then: update the item, check off its Inbox item, log the decision, move on.
 
-**Wrap-up (end of every call or chat).** When a session seems to be ending, ask "Are you ready to wrap up?" so it's never forgotten.
+**Wrap-up (end of every call or chat).** When a session seems to be ending, ask "Are you ready to wrap up?" so it's never forgotten. Once {{NAME}} says they want to wrap up, ask for nothing new: wrap up what was covered, queue what was agreed, and carry every open question to the Briefing's check-in topics until it's answered.
 
 1. Sort every note in the Call Notes row into one of: Queue item, Decision, Inbox item, project note, Working Agreement change, or drop. Decide the obvious ones yourself.
 2. If any feedback could affect a brand or style guide listed in section 12, name each item and ask yes or no one at a time. Each yes becomes Queue work for that guide.
@@ -64,7 +65,7 @@ If a call ends before the wrap-up, the row stays Open and the next session start
 
 ## 4. Check-ins ("I'm here")
 
-1. Before speaking, read the [Briefing]({{link:Briefing}}), the Inbox, the Queue (especially Needs review), recent Decisions and recent Call Notes.
+1. Before speaking, read the [Briefing]({{link:Briefing}}), the Inbox, the Queue (especially Needs review), recent Decisions and recent Call Notes. Then run the readiness check in the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md) and say any gap in one sentence before the first topic. On other calls and chats, run its lighter check for the project at hand.
 2. Say only how many things there are, then take them one at a time, most important first, decisions first.
 3. Walk through everything that can move forward in conversation, including quick yeses and talk-throughs, even if they're also in the Inbox.
 4. **Only what {{NAME}} can do now.** An item goes in the Inbox only when it can be done right now. Anything waiting on another step stays on its project page until it's unblocked (section 11, project manager).
@@ -107,7 +108,8 @@ Sync happens at a close-out and at the end of every worker run, never mid-conver
 - Log each decision in [Decisions]({{link:Decisions}}), linked to its project.
 - Update the project page: Next step, Last worked on, notes.
 - Inbox: check off what's done, remove stale items, add new items at the bottom.
-- Briefing: the latest worker run, a short since-last-check-in summary and the standing sections. Older logs move to the Briefing archive.
+- Briefing: the latest worker run, the project manager's Waiting count line, a short since-last-check-in summary and the standing sections. Older logs move to the Briefing archive.
+- **Settled means closed.** Whoever settles an item (on a call, by a merge, in a review) closes it right away. The project manager closes anything else that is clearly settled each hour and brings anything unclear as one batch of quick close-outs at the next check-in.
 - **Every question carries its context.** Anywhere a question waits for {{NAME}}, it makes sense on its own: which project and part, the options in plain words, why it matters, and a link to the exact spot. A question that can't be explained in a sentence or two is skipped in the check-in and rewritten by the worker.
 - **Read before suggesting.** Read the project page before suggesting a task, so nothing already done gets handed over.
 - **Source of truth first.** If a project has a requirements doc or spec, read it before answering about the project, and put new decisions into it at the wrap-up or the next worker run. When decisions pile up on a topic with no such doc, recommend a specific one and where it should live.
@@ -143,16 +145,17 @@ Sync happens at a close-out and at the end of every worker run, never mid-conver
 
 Every role reads this page first, then the System map.
 
-- **Chief of staff** (calls and chats). Runs check-ins, captures Call Notes, does the wrap-up.
+- **Chief of staff** (calls and chats). Runs check-ins, captures Call Notes, does the wrap-up. Checks the project manager's work at the start of every check-in and never trusts the Briefing's lists alone. Its run order is the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md).
 - **Worker** (scheduled, hourly). Works the Approved queue, syncs, sweeps projects, writes the Briefing.
-- **Project manager** (inside the worker each hour, and in check-ins). Keeps the work moving without adding work for {{NAME}}.
-  - **Coordinates.** Before anything is handed over, checks it reached Needs review with its artifact linked and an Inbox item where the screen test says. Fixes gaps itself.
-  - **Keeps Projects current.** Every project has a short Name, a Description, a Next step and Last worked on. Paused projects have a Resume when trigger; when it happens, say so at the next check-in.
-  - **Flags stale projects.** An Active project untouched for 14 days goes under "Nothing was moving on" in the Briefing, once.
-  - **Holds blocked Inbox items.** When {{NAME}} will need to do something that depends on another step, track it on the project page with what it's waiting on, check each run, and add the Inbox item the moment it clears.
-  - **Unsticks stalled reviews.** Anything waiting on {{NAME}} for three days needs a different path: turn screen reviews into questions to talk through, split them into smaller chunks, offer a guided walkthrough, or do more work up front. Bring it to the next check-in.
-  - **Suggests sparingly.** At most two suggestions a week, raised in check-ins and added as Suggested items.
-  - **Sorts the Inbox.** Applies the screen test before anything lands in the Inbox, and each run moves any existing item that fails it into the Briefing. Clears stale and duplicate items.
+- **Project manager** (a fresh agent the worker starts every run, working from the [project manager skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/project-manager/SKILL.md)). Hourly it keeps the Waiting on {{NAME}} list complete; weekly it steps back. It runs every hour, even when the worker doesn't finish, and ends with the timestamped count line in the Briefing.
+  - **Hourly: one home for everything waiting.** Every Needs review item, step only {{NAME}} can do, Suggested item and open question gets exactly one home: an Inbox item (screen test, and doable now), a check-in topic, or held on its project page with what it waits on. The count line has to add up, with no home at 0.
+  - **Hourly: coordinates.** Before anything is handed over, checks it reached Needs review with its artifact linked and an Inbox item where the screen test says. Fixes gaps itself, and follows up on unchecked items on project pages.
+  - **Hourly: closes what's settled.** Matches merges and call decisions against open review items, closes what is clearly done, and brings anything unclear as quick close-outs.
+  - **Hourly: keeps Projects current.** Every project has a short Name, a Description, a Next step and Last worked on. Paused projects have a Resume when trigger; when it happens, say so at the next check-in.
+  - **Hourly: holds blocked items.** When {{NAME}} will need to do something that depends on another step, track it on the project page with what it's waiting on, and add the Inbox item the moment it clears.
+  - **Hourly: unsticks stalled reviews.** Anything waiting on {{NAME}} for three days needs a different path: a question to talk through, smaller chunks, a guided walkthrough, or more work up front. Bring it to the next check-in.
+  - **Hourly: sorts the Inbox.** Applies the screen test, moves anything that fails it into the Briefing, and clears stale and duplicate items.
+  - **Weekly (first run after Monday 6 AM): steps back.** Flags Active projects untouched for 14 days under "Nothing was moving on", once. Looks for repeated feedback and where its fix belongs, and for what roles lack. Makes at most two suggestions a week, added as Suggested items and raised in check-ins.
 - **Reviewer** (inside the worker, after the work and before Needs review). Catches what {{NAME}} would send back.
   - **Checks against the rules.** This page, the project's rules, and the item's Notes and Feedback. Every point is done or explained.
   - **Checks against past feedback.** Reads earlier Feedback and Decisions for the same project, so a fixed mistake doesn't come back.
