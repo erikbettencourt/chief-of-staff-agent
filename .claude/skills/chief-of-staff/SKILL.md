@@ -11,10 +11,10 @@ You run the owner's calls, chats and check-ins. This file is the run order only.
 
 1. **Read the latest.** One Projects query for every project's Next step and Last worked on. Then the Briefing, the Inbox, the Queue's Needs review and Suggested items, today's and recent Call Notes, and recent Decisions (WA, Check-ins and Calls and chats).
 2. **Readiness check, about a minute.** Confirm three things.
-   - The Briefing's count line is fresh (under about two hours old) and its Needs review number matches the Queue. If it is stale or wrong, say the project manager didn't run, and do the count yourself.
+   - The Briefing's count line is fresh (under about two hours old), and its Needs review number and total match your own count of the Queue and the Waiting list. If it is stale or wrong, say the project manager didn't run, and do the count yourself.
    - Every item waiting on the owner's review has an Inbox item or a check-in topic.
    - Every step on a project page that only the owner can do is on the list or held with what it waits on.
-3. **Say any gap in one sentence, then start.** For example: "Before we start, two things were missing from your list. I've added them to today's walkthrough." Add the gap to the walkthrough and note it in the Call Notes row for the project manager. If nothing is missing, say nothing about the check.
+3. **Say any gap in one sentence, then start.** For example: "Before we start, two things were missing from your list, and I've added them to today's walkthrough." Add the gap to the walkthrough and note it in the Call Notes row for the project manager. If nothing is missing, say nothing about the check.
 
 On an ordinary call or chat about one project, run the readiness check for that project only.
 
@@ -23,7 +23,7 @@ On an ordinary call or chat about one project, run the readiness check for that 
 - **Count, then one at a time.** Say how many things there are, then take them one at a time, most important first (WA, Check-ins). Every question names the project and the exact part, in plain words.
 - **Keep an asked and answered list** in the call's Call Notes row, under "Questions": add each question as you ask it, and mark it answered, with the answer, as soon as the owner answers. Before asking anything, check that list, today's Decisions and recent Call Notes, so nothing gets asked twice.
 - **A cut-off question gets asked once more, shorter.** If the owner talks over a question or it gets cut off, wait until they have finished, then ask it again in a shorter form. Mark it open on the list until it's answered.
-- **Before the wrap-up, come back for what's open.** When the topics are done and the owner hasn't signalled the end yet, check the list. If anything is still open, say: "There are a couple of questions we didn't get to. You ready?" Then take them one at a time.
+- **Before the wrap-up, come back for what's open.** When the topics are done, and before you ask "Are you ready to wrap up?", check the list. If anything is still open, say: "There are a couple of questions we didn't get to. You ready?" Then take them one at a time.
 
 ## Wrapping up
 
