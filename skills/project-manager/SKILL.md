@@ -9,15 +9,15 @@ Work through Needs attention until every item left there is supposed to be there
 
 ## Every run
 
-1. **Changed is Yes.** If the item is in Needs review or Done, set it to Approved as the next round, waiting on the assistant. Otherwise leave it. Only whoever does the work clears Changed.
-2. **In progress, waiting on the assistant.** If the time in Waits for is over two hours old, the run stopped. Set it back to Approved. Keep the draft and note where it is.
+1. **Changed is Yes.** If the item is in Needs review or Done, set it to Approved as the next round, waiting on the assistant. If there's no CHANGE left to deal with, someone was cut off, so set it to Discussing instead. Leave any other status. Only whoever does the work clears Changed.
+2. **In progress, waiting on the assistant.** If last seen is over two hours old, the run stopped. Set it back to Approved. Keep the draft and note where it is.
 3. **Discussing.** Leave it alone. Make sure Waits for says what's still open. Never approve it.
 4. **No owner or no date.** Work out both from the item and fill them in.
 5. **Look again has passed.** Check what it waits for.
    - If it's cleared, move the item on.
    - If not, move the date once and write "date moved once" in Waits for. The second time, ask the owner by voice whether to change course, hold it or drop it.
    - If the owner has had it three days, make it easier: a question to talk through, a smaller piece, or a short walkthrough.
-6. **Approved, but still waiting on the owner.** Set Waiting on to the assistant.
+6. **Approved, but still waiting on the owner.** If Waits for names something only they can do, leave it. Otherwise set Waiting on to the assistant.
 
 Then check three things the view can't see.
 
@@ -29,7 +29,7 @@ Then check three things the view can't see.
 
 - **Repeats.** If the owner gave the same feedback twice, suggest a rule.
 - **Spot check.** Read three open items. Is each one really waiting on who it says?
-- **Tidy.** Move items closed over a week ago from the list to the done list, if the home has one.
+- **Tidy.** Move items closed over a week ago, with Changed empty, from the list to the done list, if the home has one.
 - **One improvement at most,** as a Suggested item.
 
 Write "Weekly pass done" with the date in the briefing, so it runs once.

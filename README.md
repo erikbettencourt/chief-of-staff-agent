@@ -16,6 +16,7 @@ A Second Brain that helps you get things done, even the ones that stalled or fee
 | | You see it in | Writing lives in | Good for |
 | --- | --- | --- | --- |
 | **[Free Notion inbox](homes/notion-inbox.md) (recommended)** | Notion, on your phone or computer | Google Sheets, or a folder on your computer | Most people |
+| [Google Sheets without Notion](homes/local.md) | An Inbox tab in the sheet | Google Sheets | People who don't want Notion but want it working with their computer off |
 | [Everything in Notion](homes/notion.md) | Notion | Notion, probably on a paid plan | People who already pay for Notion, or make a lot of documents and designs |
 | [Everything on your computer](homes/local.md) | A file | A folder | People who don't want Notion or Google |
 
@@ -45,14 +46,15 @@ We're being careful not to promise more than we've tried.
 
 - **Tested on made-up files, with Claude:** approving work, changes that arrive early, late or after it's finished, a call that drops, and inbox answers getting back to the list. The same Claude session wrote the rules and played every part, and the inbox was a stand-in file, not Notion.
 - **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
-- **Not tested yet:** the inbox on a real free Notion workspace, scheduled runs on this version, anything on ChatGPT, and any to-do app.
+- **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
+- **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
 
 [Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.
 
 ## What it won't catch
 
 - **Runs that stop.** Nothing alerts you. The "last run" time in your inbox is the sign.
-- **Two runs at once.** Marking an item In progress makes a clash less likely, but doesn't rule it out.
+- **Two runs at once.** Each run marks its items with its own start time and backs off if another has them. A clash is unlikely, but not impossible.
 - **Something nobody wrote down,** or wrote down wrong.
 - **A skipped step.** Nothing proves a review really happened before work reached you.
 

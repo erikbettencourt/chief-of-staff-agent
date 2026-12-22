@@ -13,6 +13,7 @@ Every open piece of work is one item on one list. This page works the same where
 | Waiting on | {{ASSISTANT}}, {{NAME}} on screen, {{NAME}} by voice, or Held |
 | Waits for | What has to happen next, in a few words |
 | Look again | The date to check it again |
+| Handed over | The date and time it last started waiting on {{NAME}}. Set it every time that happens, and keep it when the item closes. |
 | Open | A link to the thing itself, or its file path |
 | Notes | The full request, in {{NAME}}'s words |
 | Feedback | What {{NAME}} said later, newest first |
@@ -44,8 +45,8 @@ Things only {{NAME}} can do don't get their own status. If one is blocking work,
 
 1. **Raised.** Add it right away as Discussing, waiting on {{NAME}} by voice. Ideas from {{ASSISTANT}} go in as Suggested.
 2. **Approved.** Only once the topic is finished, the full request is in Notes, and {{NAME}} has said yes. Set Approved on, set Waiting on to {{ASSISTANT}}, and set Look again to tomorrow.
-3. **In progress.** Read the item again, then set this the moment work starts. Write "Run started" with the date and time in Waits for.
-4. **Needs review.** Fill in Open and Result, and set Waiting on to {{NAME}}. Look again is three days out.
+3. **In progress.** Set this the moment work starts. In Waits for, write your start time to the second, then when you were last at work: `Run 2027-01-08 14:00:07, last seen 14:00`. Read it back. If another run's start time is there, leave the item to it.
+4. **Needs review.** Fill in Open and Result, set Waiting on to {{NAME}}, and set Handed over. Look again is three days out.
 5. **Done or Dropped.** Clear Waiting on, Waits for and Look again. Keep Open and Result.
 
 If {{NAME}} sends work back, their words go at the top of Feedback. It returns to Approved, waiting on {{ASSISTANT}}, once they've finished giving feedback. Until then it's Discussing.
@@ -56,21 +57,22 @@ If a conversation drops mid-topic, its items stay in Discussing. The next conver
 
 **Whoever hears the change** does this, in order:
 
-1. Add it at the top of Feedback, numbered and dated: `CHANGE 2, 2027-01-08 14:10: make it one page`.
-2. Set Changed to Yes. If they haven't finished giving the change, also set Status to Discussing, so a dropped call can't approve half of it.
-3. Read the item back. Look at its status now, not the one you remember.
-   - **Approved or In progress.** Say it'll be worked in.
-   - **Needs review or Done.** Say "That round had already finished, so your change is the next one." Set it to Approved, waiting on {{ASSISTANT}}, once they've finished giving the change.
+1. Read the item. If it's been filed as done, move it back to the list.
+2. Set Changed to Yes. If it's in Needs review, Done or Dropped, or they're still talking it through, set it to Discussing in the same write, before taking the details. A dropped call then can't approve half a change.
+3. Add the change at the top of Feedback, numbered and dated: `CHANGE 2, 2027-01-08 14:10: make it one page`.
+4. Read the item back, and go by its status now.
+   - **It hadn't been handed over.** Say it'll be worked in.
+   - **It had.** Say "That round had already finished, so your change is the next one."
+5. Once they've finished giving the change, set it to Approved, waiting on {{ASSISTANT}}, unless it's still In progress.
 
-**Whoever works on the item** checks for changes before each main step, and before and after handing over.
+**Whoever works on the item** does this before each main step and before handing over.
 
-1. Find every CHANGE in Feedback that has no line in Changes, or whose line still says "next round".
-2. If the status is Discussing, stop. Keep what you have, and leave Changed at Yes.
-3. Otherwise work the change in.
-4. Add a line to Changes: `CHANGE 2, picked up 2027-01-08 15:05: worked in, cut to one page`.
-5. Read Feedback again. Clear Changed only when every CHANGE has a line and none says "next round".
+1. **Stop unless it's still yours.** It has to be In progress with your own start time in Waits for. Otherwise keep the draft and leave the item alone. It's been dropped, held, reopened or taken by another run.
+2. Find every CHANGE in Feedback that has no line in Changes, or whose line still says "next round". If Changed is Yes and you find none, someone was cut off. Set it to Discussing, waiting on {{NAME}} by voice, and stop.
+3. Work the change in, and add a line to Changes: `CHANGE 2, picked up 2027-01-08 15:05: worked in, cut to one page`.
+4. Read Feedback again. Clear Changed only when every CHANGE has a line and none says "next round".
 
-**If a change lands as you hand over,** write "next round" on its line and leave Changed at Yes. Set the item to Approved, waiting on {{ASSISTANT}}, and tell {{NAME}} the round had already finished. The next run works it in and updates the line.
+**Right after handing over, look for changes once more.** If one landed, write "next round" on its line and leave Changed at Yes. Set the item to Approved, waiting on {{ASSISTANT}}, and tell {{NAME}} the round had already finished. The next run works it in and updates the line.
 
 ## Writing safely
 

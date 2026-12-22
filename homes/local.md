@@ -18,13 +18,14 @@ Same fields and rules as [templates/inbox.md](../templates/inbox.md). Each thing
 
 ```
 # Inbox
-Last run 2027-01-08 14:00. 1 waiting.
+
+## run Last run 2027-01-08 14:00. 1 waiting.
 
 ## 014 Garden plan: check the welcome text
 - Where: On screen
 - Details: One version, 60 words. I'd keep the first line.
 - Open: work/014 welcome text.md
-- Since: 2027-01-08
+- Handed over: 2027-01-08 13:40
 - Answer:
 - Comment:
 ```

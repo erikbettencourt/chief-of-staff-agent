@@ -13,38 +13,46 @@ If the list itself lives in Notion, skip this page. The Waiting on {{NAME}} view
 | Where | On screen or By voice |
 | Details | Enough to answer without looking anything up: the options, why it matters, a suggestion |
 | Open | The link to look at |
-| Since | The date it started waiting |
+| Handed over | Copied from the item, so an answer can't be taken for a newer version |
 | Answer | {{NAME}} picks one: Approve, Send back, Answered, Not now or Drop |
 | Comment | {{NAME}}'s words |
 
-One extra row has the Ref "run". Its first line says when {{ASSISTANT}} last ran and how many things are waiting. An old time there means the schedule has stopped.
+One extra row has the Ref "run". Its What I need field says when {{ASSISTANT}} last ran and how many things are waiting. An old time there means the schedule has stopped.
 
 ## Every run, first thing: collect answers
 
-For each row with an Answer, find the list item with the same ID. Save their words on it first, then change it.
+For each row with an Answer:
+
+1. **Find the item with the same ID and compare Handed over.** If they differ, the answer was for an earlier version. Save it in Feedback, don't act on it, clear the row and raise it at the next chat.
+2. **Look for this answer in the item's Feedback.**
+   - **Already there, word for word.** If the item is still waiting on {{NAME}}, the last run died before acting on it, so act now. Then clear the row.
+   - **A different answer to the same handover is there.** If the item is Approved, In progress or Done, add the new one as a numbered CHANGE and set Changed to Yes. Then clear the row. Otherwise treat it as new.
+   - **Nothing there.** It's new.
+3. **For a new one,** save it at the top of Feedback, then act on it: `Inbox 2027-01-08 14:10, Send back: make it shorter`. The time is the row's Handed over.
+4. **Read the item and the row again.** If the row hasn't changed, clear it by emptying every field. If it has, go back to step 2.
 
 | Answer | On the list |
 | --- | --- |
 | Approve, on a Suggested item | Approved, waiting on {{ASSISTANT}} |
 | Approve, on Needs review | Done |
-| Send back, with a comment | The comment goes at the top of Feedback, dated. Approved, waiting on {{ASSISTANT}}. |
+| Send back, with a comment | Approved, waiting on {{ASSISTANT}}. |
 | Send back, no comment | Discussing. Ask at the next chat what should change. |
-| Answered, or Approve on anything else | The comment goes in Feedback. If it settles what the item was waiting for, set it to Approved, waiting on {{ASSISTANT}}. |
+| Answered, or Approve on anything else | If it settles what the item was waiting for, set it to Approved, waiting on {{ASSISTANT}}. |
 | Not now | Status stays. Waiting on is Held. Look again in a week, or on the date in the comment. |
 | Drop | Dropped |
 
 - **Only Answer and Comment count,** and only {{NAME}} fills them in. That's their yes.
 - **A comment with no Answer isn't finished.** Leave the row alone and raise it at the next chat.
-- **A Discussing item can't be approved here.** Save the answer and comment to its Notes, leave it Discussing and finish it in a chat. Only Drop applies.
-- **If the item is no longer waiting on {{NAME}},** don't apply the answer. Add it to Feedback and raise it at the next chat.
+- **A Discussing item can't be approved here.** Leave it Discussing and finish it in a chat. Only Drop applies.
+- **An answer on a row with no Ref** came too late to match. Clear it and mention it at the next chat.
 
-Read the list item back. Then read the row once more, and if it hasn't changed, clear it by emptying every field. If it has changed, collect it again.
+**When a chat changes an item that has a row,** collect any answer in it, then clear the row right away.
 
 ## Every run, last thing: fill the inbox
 
-1. Work out what's waiting on {{NAME}} from the list. Skip anything in the inbox already.
-2. Clear rows whose item no longer waits on them, unless the row has an answer or a comment. Rewrite any row whose question has changed.
-3. Write each new thing into a free row. Never reuse a row cleared in this same run, because {{NAME}} may still have it open on their phone. Add a row only if none are free.
+1. Clear rows whose item no longer waits on them or has been handed over again, unless the row has an answer or a comment.
+2. Work out what's waiting on {{NAME}} from the list. Skip anything already there with the same Handed over.
+3. Write each new thing into a completely empty row. Never reuse a row cleared in this same run, because {{NAME}} may still have it open on their phone. Add a row only if none are free.
 4. Update the "run" row.
 
-**Reuse rows, never delete and re-add them.** A free Notion workspace counts every block ever made, and deleting doesn't give any back. Never write in a row's page body, for the same reason.
+**Reuse rows, never delete and re-add them.** A free Notion workspace may cap how many blocks you can ever make, and deleting doesn't give any back. Never write in a row's page body, for the same reason.

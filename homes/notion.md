@@ -2,7 +2,7 @@
 
 The list, projects, notes and finished work all live in Notion, with live views. It's the nicest to look at, and it suits someone who already pays for Notion or makes a lot of designs and documents.
 
-**What it costs.** You need a paid Claude or ChatGPT account. You'll probably need a paid Notion plan too, because a new free workspace is likely to fill up in a month or two. See [docs/plans-and-limits.md](../docs/plans-and-limits.md).
+**What it costs.** You need a paid Claude or ChatGPT account. You'll probably need a paid Notion plan too, because a new free workspace could fill up in a month or two. See [docs/plans-and-limits.md](../docs/plans-and-limits.md).
 
 ## Starting here
 
@@ -29,7 +29,7 @@ Say "move my Second Brain into Notion". The assistant follows these steps.
 An established setup can take on 2.0 without starting again. Nothing changes until its owner says yes.
 
 1. **Keep your names.** If your list is called Queue and its choices say something else, map them in the Working Agreement's Where things are section.
-2. **Add only the missing fields.** Usually that's ID, Waiting on, Waits for, Look again, Open, Changed and Changes. Notion's own page link can stand in for ID.
+2. **Add only the missing fields.** Usually that's ID, Waiting on, Waits for, Look again, Handed over, Open, Changed and Changes. Notion's own page link can stand in for ID.
 3. **Fill them in for every open item,** then add the views beside your current lists.
 4. **Try both for a week.** Then switch the rules and drop the old lists. Keep a dated copy.
 5. **Point to your own copy of the skills.** If your rulebook links to files in this repo, a later update would change how your system works.

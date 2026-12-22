@@ -10,7 +10,7 @@ The list is the heart of it. Everything else is a light store beside it. Fields 
 | Notes | Name, Date, Status, Project, then the notes | One entry per conversation. Status is Open or Wrapped up. |
 | Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only. |
 | Briefing | A few lines, rewritten each run | From [templates/briefing.md](../templates/briefing.md) |
-| Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, a view, or `inbox.md` |
+| Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, an Inbox tab in Google Sheets, `inbox.md`, or a view when the list is in Notion |
 | Rules | Everything in `templates/` and `skills/`, except setup | Filled in with the person's answers |
 
 ## The shape in files
@@ -40,6 +40,7 @@ Every item and project is a heading with one line per field, always in the same 
 - Waiting on: Claude
 - Waits for: The next run
 - Look again: 2027-01-09
+- Handed over:
 - Open:
 - Notes: Two short versions, plain words.
 - Feedback:
@@ -53,7 +54,7 @@ Every item and project is a heading with one line per field, always in the same 
 
 ## The shape in Google Sheets
 
-One sheet called Second Brain, with a tab for List, Done, Projects, Decisions, Notes, Finished work, Briefing and Rules. The first row of each tab holds the field names. ID is a column of plain text, so 014 keeps its zero.
+One sheet called Second Brain, with a tab for List, Done, Projects, Decisions, Notes, Finished work, Briefing and Rules. Add one called Inbox if you don't use Notion. The first row of each tab holds the field names. ID is a column of plain text, so 014 keeps its zero.
 
 - **Find a row by its ID,** never by its row number, because rows move.
 - **Change only the cells you mean to,** never the whole tab.

@@ -19,6 +19,8 @@ You need a paid Claude or ChatGPT account. A free Notion workspace and a free Go
 
 A one-person free workspace made on or after November 23, 2026 can create 5,000 blocks. With two or more members it's 1,000. Deleting blocks doesn't give any back, and blocks made through a connection count too. This comes from excerpts of Notion's [developer docs](https://developers.notion.com/reference/workspace-block-limits) and [help page](https://www.notion.com/help/understanding-block-usage), because we couldn't open the full pages.
 
+**The sources disagree.** Other excerpts say a one-person free workspace has no block limit. We plan for 5,000, so the inbox works either way.
+
 A block is a paragraph, a list line, a page or a database. We assume a table row is one block, since each row is a page, and that filling in its fields adds none.
 
 **This is arithmetic, not a measured month.**

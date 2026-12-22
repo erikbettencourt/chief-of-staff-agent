@@ -39,7 +39,9 @@ The one-page rulebook. Setup fills in {{NAME}}, {{ASSISTANT}}, {{TIMEZONE}}, {{Q
 | --- | --- |
 | Any chat, call or check-in | Chief of staff |
 | Adding or changing an item | List |
+| Reading or filling the inbox | Inbox |
 | A scheduled run, or "work the list" | Worker |
+| The start of every run | Project manager |
 | Checking finished work | Reviewer |
 | Working on a named project | Project rules |
 | Writing something {{NAME}} will publish or send | Copy pass |

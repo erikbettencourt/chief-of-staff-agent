@@ -45,7 +45,7 @@ When things seem to be ending, ask "Ready to wrap up?" After they say yes, ask n
 2. Check that every answer and change is on its item. A decision nobody put on the item never reaches the work.
 3. Leave unfinished topics in Discussing, with what's still open in Waits for.
 4. Update the next step and Last worked on for each project you touched.
-5. Refresh the inbox.
+5. Fill the inbox (inbox rules).
 6. Mark the notes Wrapped up, say one sentence of counts, and say what happens next.
 <!-- module:wrap-up -->
 
