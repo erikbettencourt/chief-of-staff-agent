@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="t-events">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event page</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--head:var(--sans)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.t-hub{--bg:light-dark(#F4F1EC,#1B1816);--card:light-dark(#FFFFFF,#262220);--fill:light-dark(#E9E2D9,#342E2A);--ink:light-dark(#2A2421,#F1EBE4);--quiet:light-dark(#675C54,#B9AEA4);--line:light-dark(#DAD1C6,#443C36);--acc:light-dark(#8A3350,#EBA5B9);--onacc:light-dark(#FFFFFF,#2B0F18)}
+.t-hunt{--bg:light-dark(#FAF3EB,#122028);--card:light-dark(#FFFFFF,#1B2D37);--fill:light-dark(#F0E4D6,#274050);--ink:light-dark(#17303C,#EDF3F5);--quiet:light-dark(#546670,#AFC1CA);--line:light-dark(#E2D5C5,#35505F);--acc:light-dark(#17536B,#93D0E6);--onacc:light-dark(#FFFFFF,#0D2530);--pop:light-dark(#F0793A,#F58F57);--onpop:#2B1204}
+.t-budget{--bg:light-dark(#F6F3F0,#191817);--card:light-dark(#FFFFFF,#252322);--fill:light-dark(#E9E5EC,#35323F);--ink:light-dark(#25232E,#F0EDF2);--quiet:light-dark(#625E6C,#B6B0BF);--line:light-dark(#DDD7DA,#43404A);--acc:light-dark(#454191,#BDB8F6);--onacc:light-dark(#FFFFFF,#1A1840)}
+.t-potter{--bg:light-dark(#F0EDE9,#181A1C);--card:light-dark(#FBFAF8,#23272A);--fill:light-dark(#E2DDD6,#30363A);--ink:light-dark(#23282B,#ECEBE8);--quiet:light-dark(#5E6366,#B0B5B8);--line:light-dark(#D3CDC5,#3E454A);--acc:light-dark(#2C5569,#A2CADF);--onacc:light-dark(#FFFFFF,#10242E);--head:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+.t-events{--bg:light-dark(#F7F1EC,#1D1715);--card:light-dark(#FFFCFA,#29211E);--fill:light-dark(#F0E2D8,#3A2D28);--ink:light-dark(#33231D,#F5EBE5);--quiet:light-dark(#6E5A51,#C2AFA5);--line:light-dark(#E3D3C8,#4B3B35);--acc:light-dark(#9A3A20,#F3AB92);--onacc:light-dark(#FFFFFF,#33110A)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0;letter-spacing:-.015em}h1{font-size:clamp(30px,5vw,44px)}h2{font-size:24px}h3{font-size:18px}
+p{margin:0;text-wrap:pretty}a{color:var(--acc);text-underline-offset:3px}img{max-width:100%;height:auto;display:block}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+.ic{width:20px;height:20px;flex:none;fill:currentColor;vertical-align:-4px}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:max(16px,3vw)}
+.bar{border-bottom:1px solid var(--line);font-size:14px}.bar .wrap{display:flex;gap:4px 8px;flex-wrap:wrap;align-items:center;padding-block:6px}.bar a{display:inline-flex;align-items:center;min-height:36px}.bar span{color:var(--quiet)}
+main{padding-block:32px 56px}.lede{font-size:18px;color:var(--quiet);max-width:62ch;margin-top:12px}
+.stack{display:grid;gap:16px}section{margin-top:40px}section>h2{margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.quiet{color:var(--quiet)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--onacc);font-weight:650;text-decoration:none}
+.btn.two{background:transparent;color:var(--acc)}.btn.txt{background:transparent;border-color:transparent;color:var(--acc)}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid var(--quiet);font-size:13px;font-weight:600;white-space:nowrap}.tag.hot{background:var(--acc);border-color:var(--acc);color:var(--onacc)}.tag.on{background:var(--fill);border-color:var(--fill)}
+.quote{font-size:20px;line-height:1.4;font-family:var(--head)}
+.foot{border-top:1px solid var(--line);color:var(--quiet);font-size:14px}.foot .wrap{padding-block:18px}
+.scroll{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Sample set"><div class="wrap"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><a href="../index.html">Sample projects</a><span aria-hidden="true">/</span><a href="project.html">Town events email</a><span aria-hidden="true">/</span><span aria-current="page">Event page</span></div></nav>
+<style>.ev{display:none}.ev:target,.ev.on{display:block}.ev dl{margin:28px 0 0;display:grid;gap:0;max-width:560px}.ev dl div{display:grid;grid-template-columns:90px 1fr;border-top:1px solid var(--line);padding:14px 0}.ev dt{color:var(--quiet)}.ev dd{margin:0;font-weight:650;font-size:18px}</style>
+<main class="wrap" style="min-height:60vh"><article class="ev" id="lantern-walk"><h1>Lantern walk around the pond</h1><p class="lede">Bring a lantern or borrow one at the gate. It’s a slow lap of the pond, about forty minutes, with hot cider at the end. Strollers are fine the whole way.</p><dl><div><dt>When</dt><dd>Saturday, 6 pm</dd></div><div><dt>Where</dt><dd>Thistledown Park, main gate</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl></article><article class="ev" id="repair-morning"><h1>Fix-it morning</h1><p class="lede">Bring a lamp, a toaster or a torn coat. Volunteers help you mend it.</p><dl><div><dt>When</dt><dd>Saturday, 10 am</dd></div><div><dt>Where</dt><dd>Fernwick Library</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl></article><article class="ev" id="quiz"><h1>Quiz night</h1><p class="lede">Teams of up to six. Come alone and they’ll find you a table.</p><dl><div><dt>When</dt><dd>Thursday, 7:30 pm</dd></div><div><dt>Where</dt><dd>Old Mill Hall</dd></div><div><dt>Cost</dt><dd>$5 a person</dd></div></dl></article><article class="ev" id="soup-swap"><h1>Soup swap</h1><p class="lede">Make one pot, take home four different jars.</p><dl><div><dt>When</dt><dd>Friday, 6 pm</dd></div><div><dt>Where</dt><dd>Garden Club kitchen</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl></article><article class="ev" id="bird-count"><h1>Early bird count</h1><p class="lede">Two hours, warm clothes, and someone who knows the names.</p><dl><div><dt>When</dt><dd>Sunday, 8 am</dd></div><div><dt>Where</dt><dd>Bird blind, Thistledown Park</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl></article><article class="ev" id="choir"><h1>Open choir practice</h1><p class="lede">No reading music and no sign-up. Sing or listen.</p><dl><div><dt>When</dt><dd>Sunday, 4 pm</dd></div><div><dt>Where</dt><dd>Bandstand room</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl></article><p style="margin-top:28px"><a href="email.html">Back to the email</a></p></main>
+<script>{const s=()=>{const e=document.getElementById(location.hash.slice(1))||document.querySelector('.ev');document.querySelectorAll('.ev').forEach(x=>x.classList.toggle('on',x===e))};addEventListener('hashchange',s);s()}</script>
+
+<footer class="foot"><div class="wrap">Made-up sample. No real people, places, prices or accounts.</div></footer>
+</body>
+</html>

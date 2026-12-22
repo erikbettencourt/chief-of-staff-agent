@@ -68,7 +68,7 @@ We're being careful not to promise more than we've tried.
 | `core/` | Every store and its fields, in each home |
 | `modules/` | Two optional extras, Journal and Relationships |
 | `docs/` | What runs when, plans and limits, and tests to try |
-| `samples/` | Made-up projects to look around in, coming soon |
+| `samples/` | Four made-up projects to look around in. Open `samples/index.html` |
 
 The 1.0 chief of staff and project manager skills are still in `.claude/skills/`, because existing setups link to them. New setups don't use them.
 
