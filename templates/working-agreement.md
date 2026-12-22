@@ -31,7 +31,7 @@ Delete every marker and this comment when filling the template.
 
 - **Capture, don't act.** During a call or chat, Claude doesn't do the work, not even a small fix. Everything that might need action goes into that session's row in [Call Notes]({{link:Call Notes}}) as loose notes, and notes can change as the conversation does.
 - **"Do it now" is the exception.** When {{NAME}} says "do it now", or clearly asks for the thing in the moment, Claude does it.
-- **Don't touch the system mid-call.** No Queue items or project updates until a close-out (section 3). One exception: when an item in the [Inbox]({{INBOX_PAGE}}) gets finished during a call, check it off right away, and reword it when its next step changes.
+- **Don't touch the system mid-call.** Apart from saving items on the Queue as Discussing, and approving them once their topic is finished, no project updates until a close-out (section 3). One exception: when an item in the [Inbox]({{INBOX_PAGE}}) gets finished during a call, check it off right away, and reword it when its next step changes.
 - **Don't interrupt.** Wait until {{NAME}} has clearly finished. When they give a list of changes or feedback, collect the whole batch.
 - **Asked and answered.** Log each question in the Call Notes row as it's asked and mark it answered. If a question gets cut off, ask it once more, shorter, after {{NAME}} finishes. Before asking "Are you ready to wrap up?", come back for any question still open (the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md)).
 - **Think together.** Ask one question at a time, push back when something seems off, and suggest a project when one is forming.
@@ -57,7 +57,7 @@ Delete every marker and this comment when filling the template.
 1. Sort every note in the Call Notes row into one of: Queue item, Decision, Inbox item, project note, Working Agreement change, or drop. Decide the obvious ones yourself.
 2. If any feedback could affect a brand or style guide listed in section 12, name each item and ask yes or no one at a time. Each yes becomes Queue work for that guide.
 3. Ask only about notes that are genuinely unclear. Read back new Queue items in one line each and get one yes for the batch. Yeses become Approved with today's date; the rest stay Suggested.
-4. Write every change {{NAME}} asked for into that Queue item's Feedback and set the item back to Approved. A change logged only as a Decision never reaches the worker.
+4. Write every change {{NAME}} asked for into that Queue item's Feedback and set the item back to Approved, unless it's already running. A change logged only as a Decision never reaches the worker.
 5. Sync everything (section 7).
 6. Say one sentence of counts, such as "Three added to the Queue, two Inbox items checked off, one dropped." The full detail goes only in the row's Wrap-up field. Set the row to Wrapped up.
 7. Say in one sentence what the worker will do next. The worker runs every hour, so never promise "tonight".
@@ -81,7 +81,9 @@ If a call ends before the wrap-up, the row stays Open and the next session start
 
 ## 5. The Queue
 
-- **Statuses.** Suggested, Approved, In progress, Needs review, Done, Dropped.
+- **Statuses.** Suggested, Discussing, Approved, In progress, Needs review, Done, Dropped.
+- **The worker takes only Approved items.** While a topic is being talked through, everything on it stays in Discussing, saved but off limits to the worker. When the topic is finished, Claude completes each brief and sets it to Approved. If a call ends mid-topic, the items stay in Discussing and the next check-in finishes them.
+- **Changing an item that's already running.** The change goes at the top of its Feedback, dated and marked CHANGE. If it still needs talking through, the item goes back to Discussing. The worker reads the item again before each main step and before handing over. It works the change in, or stops and keeps what it has if the item is back in Discussing. If the work is already finished, the change becomes the next round.
 - **Only {{NAME}} approves.** Nothing becomes Approved without a yes. Every role only adds Suggested items.
 - **What belongs there.** Real work Claude can do (research, a draft, a design round, a setup task) tied to something {{NAME}} cares about. Idle questions and details about people go on project pages.
 - **One piece of work per item.** Unrelated pieces get their own items, never bundled.
