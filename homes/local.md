@@ -29,6 +29,8 @@ Last run 2027-01-08 14:00. 1 waiting.
 - Comment:
 ```
 
+**Rather use Google Sheets without Notion?** Set up Sheets as in [notion-inbox.md](notion-inbox.md) and add a tab called Inbox with the same fields. You answer in the sheet, and runs work with your computer off.
+
 ## Connect a to-do app
 
 This is optional, and we highly recommend it if you don't use the Notion inbox. Your list stays the real one, and the app only gets a copy of what's waiting on you.
