@@ -1,111 +1,77 @@
 # Chief of staff agent
 
-A small system where you and Claude share a Notion workspace. You talk. Claude captures what you said, queues the work, does it on an hourly schedule, checks it, and brings back only what needs your eyes.
+A Second Brain that helps you get things done, even the ones that stalled or feel too big. You talk to Claude or ChatGPT. It writes things down, does the work you approve on a schedule, checks it, and brings back only what needs you.
 
-Open this repo in Claude Code, say "set up my Second Brain", answer a few questions, and Claude builds the whole thing in your Notion for you.
+**It's free with a paid Claude or ChatGPT account.** That's the one thing you need to pay for. Notion and Google both work on their free plans in the setup we recommend. You don't need GitHub, code or keys.
 
-## How it works
+## What it's good at
 
-The system runs as one loop, and every part of it is a plain rule in a rulebook you own.
+- **Getting you started.** Setup asks what you've always wanted to do, then turns one or two of those into projects with a first step small enough for one sitting.
+- **Getting you unstuck.** When a project goes quiet for a week, it brings it up with one small next step. You choose how long is quiet. Small things add up.
+- **Not losing anything.** Everything open is one item on one list, and each one says who it's waiting on and when to look again.
+- **Working only on what's ready.** Nothing half discussed gets picked up. If you change your mind partway through, the change is tracked until it's dealt with.
 
-- **Capture.** Every call or chat gets a row in Call Notes. Claude collects loose notes and doesn't act mid-conversation, unless you say "do it now".
-- **Wrap-up.** At the end, each note becomes a Queue item, a decision, an Inbox item, a project note or nothing. Claude reads the new Queue items back and you give one yes for the batch.
-- **Queue.** Nothing becomes Approved work without your yes. Approved means "do it now", so there's no scheduling of phases on your behalf.
-- **Hourly worker.** A Claude Code scheduled task works every Approved item, oldest first, and saves each result as an Artifact marked Needs review.
-- **Project manager.** A fresh agent the worker starts every hour, working from its own short skill. It gives everything waiting on you exactly one home, closes what's already settled, holds items you can't act on yet and writes one count line in the Briefing that has to add up. Once a week it steps back and looks for what keeps going wrong.
-- **Reviewer.** Also runs inside the worker. It checks each piece against your rules and past feedback before you see it, and sends it back for a fix up to three times on its own.
-- **Design and builds.** Claude can also design and build things for you, like screens, pages, prototypes and small sites. Say so at setup and the reviewer checks visual work at phone and desktop sizes, in light and dark mode, before you see it.
-- **Briefing.** The worker rewrites one page each run: what moved, what needs you and what to talk through next.
-- **Check-ins.** Say "I'm here". Claude reads the Briefing and the latest notes, checks the project manager's work and says any gap in one sentence, then says how many things there are and takes them one at a time. It keeps a list of what it asked, so nothing is asked twice and nothing is left open.
-- **Review.** You clear Needs review in one sitting with three outcomes: approve, send back with notes, or drop.
+## Where it lives
 
-## What setup builds
+| | You see it in | Writing lives in | Good for |
+| --- | --- | --- | --- |
+| **[Free Notion inbox](homes/notion-inbox.md) (recommended)** | Notion, on your phone or computer | Google Sheets, or a folder on your computer | Most people |
+| [Everything in Notion](homes/notion.md) | Notion | Notion, probably on a paid plan | People who already pay for Notion, or make a lot of documents and designs |
+| [Everything on your computer](homes/local.md) | A file | A folder | People who don't want Notion or Google |
 
-The core is seven pieces, and two optional modules add to it without changing it.
+You can start with the first and move into Notion later. The files are shaped for it.
 
-| Piece | Kind | What it holds |
-| --- | --- | --- |
-| Queue | Database | Work for Claude, from Suggested to Done |
-| Projects | Database | One page per project, with its next step |
-| Artifacts | Database | Everything Claude makes, marked for review |
-| Decisions | Database | What you decided, so nobody asks twice |
-| Call Notes | Database | One row per conversation, the scratchpad |
-| Briefing | Page | What moved and what needs you |
-| Inbox | Page | Only what Claude needs you to look at |
-| Journal | Module | Brain dumps and journal entries, cleaned up |
-| Relationships | Module | People you want to stay in touch with, and a light nudge every two weeks |
+## Set it up
 
-Setup also writes your Working Agreement (the rulebook), Project rules, a System map, a copy pass and a Setup page with two blocks to paste. The full list with every field is in [core/stores.md](core/stores.md).
+1. [Download the setup files](https://github.com/erikbettencourt/chief-of-staff-agent/archive/refs/heads/main.zip) and unzip them. You don't need a GitHub account.
+2. Make a folder called Second Brain and put the unzipped folder inside it.
+3. Open the Claude or ChatGPT desktop app and give it the Second Brain folder.
+4. Say "Read skills/setup/SKILL.md in the setup files and set up my Second Brain."
+5. Answer the questions, connect what it asks for, and paste the two blocks it gives you.
 
-## Quick start
+**No desktop app?** If you're using Google Sheets or Notion, start a chat, attach the zip and say the same thing.
 
-Setup takes about fifteen minutes, most of it answering questions.
+Setup ends with a test that goes from your phone to your list and back. It isn't ready until that passes.
 
-**You need:**
-- A paid Claude plan (Pro or above), since the hourly worker runs as a scheduled task.
-- Claude Code installed.
-- A Notion account.
+## Day to day
 
-**Steps:**
+- **Say "I'm here"** for a check-in. It tells you what moved, then takes things one at a time.
+- **Answer in the inbox** whenever you like. Pick Approve, Send back, Not now or Drop.
+- **Say "work the list"** to run it by hand.
 
-1. Clone this repo and open it in Claude Code.
-2. Connect Notion. In your terminal, run:
+## What's been tested
 
-   ```
-   claude mcp add --transport http --scope user notion https://mcp.notion.com/mcp
-   ```
+We're being careful not to promise more than we've tried.
 
-   Then type `/mcp` in Claude Code, pick notion and sign in. `--scope user` makes Notion available in every folder, not only this one.
-3. Say "set up my Second Brain".
-4. Answer the questions. Claude builds everything under one new Notion page and checks that it all works.
-5. Create a Claude Project, paste in the project instructions from your new Setup page, and connect Notion to it.
-6. Create the hourly worker as a cloud scheduled task, at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` in Claude Code. Set it to run every hour, add the Notion connector, and paste the worker prompt from the Setup page. Claude offers to do this step for you when it can.
-7. Open your Claude Project and say "I'm here" for your first check-in.
+- **Tested on made-up files, with Claude:** approving work, changes that arrive early, late or after it's finished, a call that drops, and inbox answers getting back to the list. The same Claude session wrote the rules and played every part, and the inbox was a stand-in file, not Notion.
+- **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
+- **Not tested yet:** the inbox on a real free Notion workspace, scheduled runs on this version, anything on ChatGPT, and any to-do app.
 
-To add a module later, open the repo again and say "add the Relationships module" or "add the Journal module".
+[Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.
 
-For a plain list of everything that runs without you and when, see [docs/what-runs-when.md](docs/what-runs-when.md).
+## What it won't catch
 
-## What's in this repo
+- **Runs that stop.** Nothing alerts you. The "last run" time in your inbox is the sign.
+- **Two runs at once.** Marking an item In progress makes a clash less likely, but doesn't rule it out.
+- **Something nobody wrote down,** or wrote down wrong.
+- **A skipped step.** Nothing proves a review really happened before work reached you.
 
-```
-.claude/skills/setup/SKILL.md   the setup skill (first setup and adding a module)
-.claude/skills/project-manager/SKILL.md   the project manager's hourly and weekly run order
-.claude/skills/chief-of-staff/SKILL.md    the chief of staff's run order for check-ins and calls
-docs/what-runs-when.md          every job that runs without you, in plain words
-core/stores.md                  every database and page, with fields and build order
-core/requires.md                what each rule depends on, and who sets it up
-templates/                      the rulebook and pages setup fills in
-  working-agreement.md
-  project-rules.md
-  briefing.md
-  system-map.md
-  copy-pass.md
-  project-instructions.md
-  worker-prompt.md
-modules/                        optional features, each with the same five headings
-  README.md                     the module contract
-  journal/module.md
-  relationships/module.md
-CHANGELOG.md
-```
+## What's in here
+
+| Folder | What it holds |
+| --- | --- |
+| `homes/` | Setup steps for each place it can live |
+| `templates/` | The one-page Working Agreement, the list and inbox rules, and prompts to paste |
+| `skills/` | Setup, chief of staff, worker, project manager and reviewer |
+| `core/` | Every store and its fields, in each home |
+| `modules/` | Two optional extras, Journal and Relationships |
+| `docs/` | What runs when, plans and limits, and tests to try |
+| `samples/` | Made-up projects to look around in, coming soon |
+
+The 1.0 chief of staff and project manager skills are still in `.claude/skills/`, because existing setups link to them. New setups don't use them.
 
 ## Your data stays yours
 
-Nothing about you lives in this repo. Your answers go only into your own Notion, and the rulebook Claude follows is the copy in your workspace, not the template here. Keep your filled-in pages out of any fork you share.
+Your answers go only into your own Second Brain. Keep your filled-in files out of any copy you share.
 
-## Principles
-
-- **You decide, Claude proposes.** Only you approve work or change the rulebook.
-- **Capture first, act later.** Conversations stay conversations; the work happens after.
-- **Always check the latest first.** Claude reads the newest notes and decisions before it says anything about a project.
-- **Never on your behalf.** Claude never messages, publishes, shares or spends without your explicit yes.
-- **Stay lean.** One rulebook, short names, no rule added without your yes.
-
-## Today it runs on Claude and Notion
-
-The rules are plain Markdown any assistant can read, so only the setup skill is tied to Claude Code and Notion. Other stores, such as Markdown files in a repo, could come later as modules.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+MIT licensed. See [LICENSE](LICENSE).

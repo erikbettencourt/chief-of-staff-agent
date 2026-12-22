@@ -4,14 +4,13 @@ A light touch for staying in touch with people. Claude logs contact on its own w
 
 ## What it needs from the core
 
-- Check-ins and the wrap-up (Working Agreement sections 3 and 4).
-- Call Notes, read only, to spot contact that clearly happened.
-- The Inbox, for an outreach reminder when the person wants one.
+- The chief of staff skill.
+- Notes, read only, to spot contact that clearly happened.
 - The Journal module, if installed, read only.
 
 ## What it creates
 
-Two databases at the top level of the home page, Relationships first because Outreach links to it.
+Two stores beside the others, Relationships first because Outreach links to it. In Sheets they're tabs, and in files they're `relationships.md` and `outreach.md`.
 
 ### Relationships
 
@@ -22,7 +21,7 @@ Two databases at the top level of the home page, Relationships first because Out
 | Cadence | Select | Weekly, Monthly, Quarterly, Yearly, No cadence |
 | Status | Select | Active, On hold, Natural, No cadence |
 | Last reached out | Date | |
-| Next due | Formula | Last reached out plus the cadence; blank when Status isn't Active |
+| Next due | Formula | Last reached out plus the cadence; blank when Status isn't Active. In Sheets or files, work it out when asked. |
 | Met at | Text | |
 | Notes | Text | What the person has shared about them |
 
@@ -43,33 +42,23 @@ The cadence is how often the person wants to be in touch. Claude asks every two 
 
 ## Rules it adds
 
-Slot `module:relationships-checkin` (Working Agreement section 4, after the list):
-
-```
-Every second week, the check-in ends with the outreach question (section 8).
-```
-
-Slot `module:relationships-sync` (Working Agreement section 7):
+Slot `module:wrap-up`:
 
 ```
 - **Relationships.** Whenever {{NAME}} mentions they talked to, met, saw or plan to see someone, or Claude drafts a message for them, update that person's row without asking: Last reached out for contact that happened, a dated note for plans, and notes on what {{NAME}} learned about them.
 ```
 
-Slot `module:relationships-outreach` (Working Agreement section 8):
+Slot `module:check-in`:
 
 ```
-- **Outreach, light touch.** Contact is logged automatically where it's clear: when {{NAME}} mentions talking to, seeing or texting someone, when Claude drafts a message for a named person, and from new Call Notes rows and Journal entries (read only). Log it in [Outreach]({{link:Outreach}}) and set Last reached out. Every two weeks, at the end of a check-in, ask "Have you reached out to [name]?" about up to three people whose cadence has come round with nothing logged, one at a time, and wait for the answer. Yes: ask a couple of questions about how it went or what's planned, then update their row. No: ask whether to add reaching out to the Inbox. Between asks, say nothing about outreach. {{NAME}} can skip, hold, move or drop anyone with a word. Skip anyone with Status Natural, No cadence or On hold. Never message anyone.
+- **Outreach, light touch.** Contact is logged automatically where it's clear: when {{NAME}} mentions talking to, seeing or texting someone, when Claude drafts a message for a named person, and from new notes and Journal entries (read only). Log it in Outreach and set Last reached out. Every two weeks, at the end of a check-in, ask "Have you reached out to [name]?" about up to three people whose cadence has come round with nothing logged, one at a time, and wait for the answer. Yes: ask a couple of questions about how it went or what's planned, then update their row. No: ask whether they'd like a reminder, and offer to add it to their to-do app. Between asks, say nothing about outreach. {{NAME}} can skip, hold, move or drop anyone with a word. Skip anyone with Status Natural, No cadence or On hold. Never message anyone.
 ```
 
-Slot `module:where` (Working Agreement section 12):
-
-```
-- [Relationships]({{link:Relationships}}) and [Outreach]({{link:Outreach}}): people and who's due.
-```
+Add both to Where things are in the Working Agreement.
 
 ## What the person does
 
-Names a few people and how often they want to be in touch, by voice or as a pasted list, and says who they're naturally in touch with already. Claude fills the rows. Names stay in the person's own Notion, never in this repo.
+Names a few people and how often they want to be in touch, by voice or as a pasted list, and says who they're naturally in touch with already. Claude fills the rows. Names stay in the person's own Second Brain, never in this repo.
 
 ## How Claude checks it works
 

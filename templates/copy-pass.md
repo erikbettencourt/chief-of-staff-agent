@@ -1,6 +1,6 @@
 # Voice and copy pass
 
-> Read before writing or reviewing any copy {{NAME}} will publish, print or send. Every chat, call and worker run does this first pass so {{NAME}} never has to call out basic problems.
+> Read before writing or reviewing any copy {{NAME}} will publish, print or send.
 
 ## 1. Voice
 
@@ -21,7 +21,7 @@ None yet. Lines {{NAME}} cuts go here, with why.
 Run every time, before {{NAME}} sees it.
 
 1. **Edit lightly.** When revising existing copy, change only what breaks a rule here. If a sentence is clear and true, leave it alone.
-2. **Facts.** Check every claim against a source: code, the live page, Decisions or past notes. Check places, hours and dates. Use {{NAME}}'s exact words when they give them.
+2. **Facts.** Check every claim against a source: the live page, decisions or past notes. Check places, hours and dates. Use {{NAME}}'s exact words when they give them.
 3. **Draft in their voice,** then tighten without losing substance.
 4. **Headings carry the point.** Many readers only scan headings, so each one states its section's point in plain words.
 5. **Cold read.** Read it as a stranger would. Does every "it" and "this" point to something clear? Does each sentence follow from the one before? Could a reader take it as presumptuous? If a line needs explaining, rewrite it.

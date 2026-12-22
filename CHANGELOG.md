@@ -1,6 +1,19 @@
 # Changelog
 
-## Unreleased
+## 2.0 (unreleased)
+
+A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You need a paid Claude or ChatGPT account.
+
+- **One list.** Every open item says who it's waiting on, what it waits for, when to look again and where to open it. To-dos, topics and counts are views of it.
+- **Choose where it lives.** We recommend a free Notion inbox with the writing in Google Sheets or a folder. Everything in Notion and everything on your computer also work, and files can move into Notion later.
+- **Changes don't get lost.** A change to approved work sets Changed, which stays until someone writes down what was done about it. If it came too late, you're told and it becomes the next round.
+- **Help starting and unsticking projects.** Setup asks what you've always wanted to do. A project that's quiet for a week comes up with one small step, and you can change the number.
+- **A one-page Working Agreement.** Everything else opens only when it's needed. The project manager works through Needs attention instead of comparing lists.
+- **Connectors are part of setup,** for chats and for the scheduled task, and setup ends with a test of both.
+- **Gone.** The count line, the check-in counter, review status in two places and the System map.
+- **If you're on 1.0,** nothing changes. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved or changed. To upgrade, see [homes/notion.md](homes/notion.md).
+
+## 1.0 changes after v0.1.0
 
 - The worker never picks up half-discussed work. A new Queue status, Discussing, holds everything raised on a call until its topic is finished, and only then does it become Approved. A change to something already running goes at the top of its Feedback, marked CHANGE, and the worker rereads the item as it goes.
 - Three reviewer checks. Every preview link is opened in a real browser before it reaches your Inbox. If you chose design work, contrast also covers illustrations people need to read, and sites are looked at with a dark mode browser extension on.

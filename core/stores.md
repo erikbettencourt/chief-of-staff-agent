@@ -1,98 +1,76 @@
-# Stores
+# What gets built
 
-Every database and page the core needs, with its fields and the order to build them in. The setup skill reads this file. Modules list their own stores in their `module.md`.
+The list is the heart of it. Everything else is a light store beside it. Fields and choices are the same in every home, so moving from one to another is a copy, not a redesign.
 
-Everything goes under one home page, at the top level of it. Never nest a database inside a project page or inside Artifacts. Names stay short and easy to scan; longer context for Claude goes in a description field.
-
-## Home page
-
-A plain page, named by the person at setup (default "Second Brain"). Its body is a short list of links to everything below, Briefing first.
-
-## Databases
-
-Create them in this order, because later ones link to earlier ones.
-
-### 1. Projects
-
-One page per project.
-
-| Field | Type | Options or notes |
+| Store | Fields | Notes |
 | --- | --- | --- |
-| Name | Title | Short, a few words |
-| Status | Select | Idea, Exploring, Active, Paused, Done |
-| Priority | Select | High, Medium, Low |
-| Next step | Text | One line |
-| Description | Text | Context for Claude |
-| Resume when | Text | The trigger that brings a Paused project back |
-| Last worked on | Date | |
+| List | See [templates/list.md](../templates/list.md) | One item per piece of work |
+| Projects | Name, Status, Why it matters, Next step, Last worked on, Quiet after, Resume when | Status is Idea, Active, Paused or Done. Quiet after is empty unless this project has its own number. |
+| Decisions | Decision, Date, Project, Item | Item is the ID it changed, or "none" |
+| Notes | Name, Date, Status, Project, then the notes | One entry per conversation. Status is Open or Wrapped up. |
+| Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only. |
+| Briefing | A few lines, rewritten each run | From [templates/briefing.md](../templates/briefing.md) |
+| Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, a view, or `inbox.md` |
+| Rules | Everything in `templates/` and `skills/`, except setup | Filled in with the person's answers |
 
-### 2. Queue
+## The shape in files
 
-One piece of work for Claude per row. Unrelated pieces of work never share a row.
+```
+Second Brain/
+  AGENTS.md         "Read rules/working-agreement.md first."
+  CLAUDE.md         "@AGENTS.md"
+  list.md           open items
+  done.md           closed items, moved here after a week
+  projects.md
+  decisions.md
+  briefing.md
+  inbox.md          only if you don't use Notion for the inbox
+  notes/            2027-01-08 garden plan.md
+  work/             finished work, one file or folder each
+  rules/            working-agreement.md, list.md, inbox.md, worker.md and the rest
+```
 
-| Field | Type | Options or notes |
-| --- | --- | --- |
-| Task | Title | |
-| Status | Select | Suggested, Discussing, Approved, In progress, Needs review, Done, Dropped |
-| Project | Relation | Projects |
-| Notes | Text | What the person asked for, with context |
-| Feedback | Text | The person's notes when they send work back |
-| Result | Text | Link to the Artifact, or a one-line outcome |
-| Source | Select | Check-in, Call, Worker (modules add their own) |
-| Added | Date | |
-| Approved on | Date | |
+Every item and project is a heading with one line per field, always in the same order, with empty fields left in. That's what makes moving to Notion clean.
 
-### 3. Artifacts
+```
+## 014 Draft the welcome text
+- Task: Draft the welcome text
+- Status: Approved
+- Project: Garden plan
+- Waiting on: Claude
+- Waits for: The next run
+- Look again: 2027-01-09
+- Open:
+- Notes: Two short versions, plain words.
+- Feedback:
+  - CHANGE 1, 2027-01-08 14:10: one version is enough
+- Changed: Yes
+- Changes:
+- Result:
+- Added: 2027-01-07
+- Approved on: 2027-01-08
+```
 
-Everything Claude makes.
+## The shape in Google Sheets
 
-| Field | Type | Options or notes |
-| --- | --- | --- |
-| Name | Title | Short |
-| Type | Select | Research, Draft, Spec, Analysis, Design, Other |
-| Status | Select | Needs review, Reviewed, Final, Archived |
-| Project | Relation | Projects |
-| Description | Text | What it is and what feedback is needed |
-| Final part | Text | Which part is final, when only part is |
-| Created | Created time | |
+One sheet called Second Brain, with a tab for List, Done, Projects, Decisions, Notes, Finished work, Briefing and Rules. The first row of each tab holds the field names. ID is a column of plain text, so 014 keeps its zero.
 
-Add a view called Final that shows Status Final, grouped by Project.
+- **Find a row by its ID,** never by its row number, because rows move.
+- **Change only the cells you mean to,** never the whole tab.
+- **Rules has two columns,** Page and Rule, with one rule per row. A run reads only the pages it needs.
+- **Long finished work** is a Google Doc in a Drive folder called Second Brain, linked from the Finished work tab.
 
-### 4. Decisions
+## The shape in Notion
 
-What the person decided, so nobody asks twice.
+One database each for the List, Projects, Decisions, Notes and Finished work, at the top level of one page called Second Brain. The briefing and rules are pages.
 
-| Field | Type | Options or notes |
-| --- | --- | --- |
-| Decision | Title | A few words |
-| Details | Text | The decision with its context |
-| Date | Date | |
-| Project | Relation | Projects |
+| Field | Notion type |
+| --- | --- |
+| Status, Waiting on | Select |
+| Look again, Added, Approved on, Last worked on, Date | Date |
+| Changed | Checkbox. Ticked means Yes. |
+| Open, Link | URL |
+| Project, Item | Relation |
+| ID, and everything else | Text |
 
-### 5. Call Notes
-
-One row per call or chat. The notes themselves go in the page body.
-
-| Field | Type | Options or notes |
-| --- | --- | --- |
-| Call | Title | Three to five words, or at least the date |
-| Status | Select | Open, Wrapped up |
-| Mode | Select | Voice, Chat |
-| Date | Date | |
-| Project | Relation | Projects |
-| Wrap-up | Text | The full wrap-up detail |
-
-## Pages
-
-Create these after the databases, so their links resolve. Each one starts from a file in `templates/`.
-
-| Page | Template | Notes |
-| --- | --- | --- |
-| Working Agreement | `templates/working-agreement.md` | The rulebook. Every role reads it first. |
-| Project rules | `templates/project-rules.md` | Starts empty apart from its header. |
-| System map | `templates/system-map.md` | Lists the worker and any module jobs. |
-| Briefing | `templates/briefing.md` | The worker rewrites it each run. |
-| Voice and copy pass | `templates/copy-pass.md` | The reviewer's first pass on any copy. |
-| Inbox | none | A page of checkbox items: only what Claude needs the person to look at. Always its own page, kept apart from the person's own to-dos. |
-| Setup | none | Holds the two blocks to paste: project instructions and the worker prompt. |
-| Briefing archive | none | Older worker logs move here. |
+Make a saved view for each one in the list rules: Waiting on you on screen, Waiting on you by voice, Held, With the assistant, and Needs attention.
