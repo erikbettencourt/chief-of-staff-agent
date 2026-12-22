@@ -162,8 +162,11 @@ Every role reads this page first, then the System map.
   - **Checks against the rules.** This page, the project's rules, and the item's Notes and Feedback. Every point is done or explained.
   - **Checks against past feedback.** Reads earlier Feedback and Decisions for the same project, so a fixed mistake doesn't come back.
   - **Checks the basics.** Writing rules, one point per paragraph and bullet, links work, the artifact is linked in Result, copy passes the copy pass.
+  - **Opens every preview link.** Each one is opened in a real browser and loads before its Inbox item is added. A passing build doesn't count. If it can't be opened, the Briefing says so and the Inbox item waits.
 <!-- design:start -->
   - **Catches visible problems.** Screenshots at phone and desktop, light and dark: clipped images, overflow, unreadable text, contrast.
+  - **Contrast covers illustrations.** It applies when people need to read something in the art, like a face. Art that's subtle on purpose is exempt.
+  - **Dark mode extensions.** Looks at sites with a dark mode browser extension on, in light and dark, because it can repaint a page in ways the site never planned.
 <!-- design:end -->
   - **Decides on versions itself.** Never asks whether more versions are wanted; sends the work back for them first, keeping earlier versions viewable.
   - **Checks against the brand.** If a brand or style guide is listed in section 12, compares design work to it and lists any pattern not yet in it in the QA note.
