@@ -30,7 +30,7 @@ For each row with an Answer:
      - **Send back with a comment, or Answered,** goes on as a change to work in.
      - **Anything else** is settled now. Put the item back to the status in its Inbox line, then apply the table to the new answer: Approve is Done or Approved, Drop is Dropped, Not now is Held, Send back with no comment is Discussing. Add a line in Changes, and clear Changed if no other change is left.
 
-     Clear the row. If the item has any other status, treat the answer as new.
+     Clear the row. If the item is Dropped, first put it back to the status in its Inbox line, waiting on {{NAME}}. Then, as with any other status, treat the answer as new.
    - **Nothing there.** It's new.
 3. **For a new one,** save it at the top of Feedback, then act on it: `Inbox 2027-01-08 14:10, was Needs review, Send back: make it shorter`. The time is the row's Handed over, and the status is the item's before you act.
 4. **Read the item and the row again.** If the row hasn't changed, clear it by emptying every field. If it has, go back to step 2.
