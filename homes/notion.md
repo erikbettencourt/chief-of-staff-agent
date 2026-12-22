@@ -10,7 +10,7 @@ The list, projects, notes and finished work all live in Notion, with live views.
 2. Build the stores as [core/stores.md](../core/stores.md) describes. The Waiting on you views are your inbox.
 3. Add the schedule and run the write test, both as in [notion-inbox.md](notion-inbox.md), using the view in place of the inbox table. Leave the task's folder empty so it runs with your computer off.
 
-To answer from your phone, open the item and set its Status. To send something back, write in Feedback and set Status to Approved. The next run moves it off your list.
+To answer from your phone, open the item and set its Status. To send something back, write in Feedback and set Status to Approved. If it was waiting on a step from you, also set Waiting on to your assistant. The next run moves it off your list.
 
 ## Moving here from files or Sheets
 

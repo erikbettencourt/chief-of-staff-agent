@@ -6,7 +6,7 @@ A Second Brain that helps you get things done, even the ones that stalled or fee
 
 ## What it's good at
 
-- **Getting you started.** Setup asks what you've always wanted to do, then turns one or two of those into projects with a first step small enough for one sitting.
+- **Getting you started.** Setup asks what you've always wanted to do, then turns one to three of those into projects with a first step small enough for one sitting.
 - **Getting you unstuck.** When a project goes quiet for a week, it brings it up with one small next step. You choose how long is quiet. Small things add up.
 - **Not losing anything.** Everything open is one item on one list, and each one says who it's waiting on and when to look again.
 - **Working only on what's ready.** Nothing half discussed gets picked up. If you change your mind partway through, the change is tracked until it's dealt with.

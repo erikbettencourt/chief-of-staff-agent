@@ -26,9 +26,13 @@ For each row with an Answer:
 1. **Find the item with the same ID and compare Handed over.** If they differ, the answer was for an earlier version. Save it in Feedback, don't act on it, clear the row and raise it at the next chat.
 2. **Look for this answer in the item's Feedback.**
    - **Already there, word for word.** If the item is still waiting on {{NAME}}, the last run died before acting on it, so act now. Then clear the row.
-   - **A different answer to the same handover is there.** If the item is Approved, In progress or Done, add the new one as a numbered CHANGE and set Changed to Yes. Then clear the row. Otherwise treat it as new.
+   - **A different answer to the same handover is there.** If the item is Approved, In progress or Done, add the new one as a numbered CHANGE and set Changed to Yes. Then:
+     - **Send back with a comment, or Answered,** goes on as a change to work in.
+     - **Anything else** is settled now. Put the item back to the status in its Inbox line, then apply the table to the new answer: Approve is Done or Approved, Drop is Dropped, Not now is Held, Send back with no comment is Discussing. Add a line in Changes, and clear Changed if no other change is left.
+
+     Clear the row. If the item has any other status, treat the answer as new.
    - **Nothing there.** It's new.
-3. **For a new one,** save it at the top of Feedback, then act on it: `Inbox 2027-01-08 14:10, Send back: make it shorter`. The time is the row's Handed over.
+3. **For a new one,** save it at the top of Feedback, then act on it: `Inbox 2027-01-08 14:10, was Needs review, Send back: make it shorter`. The time is the row's Handed over, and the status is the item's before you act.
 4. **Read the item and the row again.** If the row hasn't changed, clear it by emptying every field. If it has, go back to step 2.
 
 | Answer | On the list |
