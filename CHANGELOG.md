@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The worker never picks up half-discussed work. A new Queue status, Discussing, holds everything raised on a call until its topic is finished, and only then does it become Approved. A change to something already running goes at the top of its Feedback, marked CHANGE, and the worker rereads the item as it goes.
 - Three reviewer checks. Every preview link is opened in a real browser before it reaches your Inbox. If you chose design work, contrast also covers illustrations people need to read, and sites are looked at with a dark mode browser extension on.
 - Two gates so nothing slips. The main worker runs the review itself, even when a helper built the work, and nothing reaches Needs review until that review has passed or reached its limit. At the wrap-up, every change you asked for goes into that Queue item's Feedback and the item returns to Approved.
 - Next steps stay current. At the wrap-up the chief of staff rewrites the Next step of every project the session touched, checks each topic against recent Decisions before asking, and opens each check-in with what moved. Each hour the project manager compares every Next step with the project's newest Decision, Call Notes and merge, and rewrites any that are stale before anything is asked from them.

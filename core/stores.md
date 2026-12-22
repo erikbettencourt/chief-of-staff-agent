@@ -33,7 +33,7 @@ One piece of work for Claude per row. Unrelated pieces of work never share a row
 | Field | Type | Options or notes |
 | --- | --- | --- |
 | Task | Title | |
-| Status | Select | Suggested, Approved, In progress, Needs review, Done, Dropped |
+| Status | Select | Suggested, Discussing, Approved, In progress, Needs review, Done, Dropped |
 | Project | Relation | Projects |
 | Notes | Text | What the person asked for, with context |
 | Feedback | Text | The person's notes when they send work back |
