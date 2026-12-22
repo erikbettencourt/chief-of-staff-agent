@@ -57,9 +57,10 @@ Delete every marker and this comment when filling the template.
 1. Sort every note in the Call Notes row into one of: Queue item, Decision, Inbox item, project note, Working Agreement change, or drop. Decide the obvious ones yourself.
 2. If any feedback could affect a brand or style guide listed in section 12, name each item and ask yes or no one at a time. Each yes becomes Queue work for that guide.
 3. Ask only about notes that are genuinely unclear. Read back new Queue items in one line each and get one yes for the batch. Yeses become Approved with today's date; the rest stay Suggested.
-4. Sync everything (section 7).
-5. Say one sentence of counts, such as "Three added to the Queue, two Inbox items checked off, one dropped." The full detail goes only in the row's Wrap-up field. Set the row to Wrapped up.
-6. Say in one sentence what the worker will do next. The worker runs every hour, so never promise "tonight".
+4. Write every change {{NAME}} asked for into that Queue item's Feedback and set the item back to Approved. A change logged only as a Decision never reaches the worker.
+5. Sync everything (section 7).
+6. Say one sentence of counts, such as "Three added to the Queue, two Inbox items checked off, one dropped." The full detail goes only in the row's Wrap-up field. Set the row to Wrapped up.
+7. Say in one sentence what the worker will do next. The worker runs every hour, so never promise "tonight".
 
 If a call ends before the wrap-up, the row stays Open and the next session starts by wrapping it up. The worker never acts on Call Notes.
 
@@ -157,6 +158,7 @@ Every role reads this page first, then the System map.
   - **Hourly: sorts the Inbox.** Applies the screen test, moves anything that fails it into the Briefing, and clears stale and duplicate items.
   - **Weekly (first run after Monday 6 AM): steps back.** Flags Active projects untouched for 14 days under "Nothing was moving on", once. Looks for repeated feedback and where its fix belongs, and for what roles lack. Makes at most two suggestions a week, added as Suggested items and raised in check-ins.
 - **Reviewer** (inside the worker, after the work and before Needs review). Catches what {{NAME}} would send back.
+  - **The main worker runs it.** Even when a helper built the work, the main worker starts the review, and nothing moves to Needs review until it has passed or reached the three send-back limit.
   - **Checks against the rules.** This page, the project's rules, and the item's Notes and Feedback. Every point is done or explained.
   - **Checks against past feedback.** Reads earlier Feedback and Decisions for the same project, so a fixed mistake doesn't come back.
   - **Checks the basics.** Writing rules, one point per paragraph and bullet, links work, the artifact is linked in Result, copy passes the copy pass.

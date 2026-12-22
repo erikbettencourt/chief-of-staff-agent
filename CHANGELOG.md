@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Two gates so nothing slips. The main worker runs the review itself, even when a helper built the work, and nothing reaches Needs review until that review has passed or reached its limit. At the wrap-up, every change you asked for goes into that Queue item's Feedback and the item returns to Approved.
 - Next steps stay current. At the wrap-up the chief of staff rewrites the Next step of every project the session touched, checks each topic against recent Decisions before asking, and opens each check-in with what moved. Each hour the project manager compares every Next step with the project's newest Decision, Call Notes and merge, and rewrites any that are stale before anything is asked from them.
 - The project manager is now its own fresh agent, started by the worker every hour from a short skill (`.claude/skills/project-manager/SKILL.md`). Each hour it gives everything waiting on you exactly one home, closes what's settled and writes a Waiting count line in the Briefing that has to add up. Weekly duties moved to one pass on Monday mornings.
 - The chief of staff has its own skill (`.claude/skills/chief-of-staff/SKILL.md`): a readiness check at the start of every check-in, an asked and answered list in Call Notes, one shorter retry for a cut-off question, and no new asks once you're wrapping up. Open questions carry over to the next check-in until answered.
