@@ -1,6 +1,6 @@
-# Chief of staff agent
+# Second Brain
 
-A small system where you and Claude share a Notion workspace. You talk. Claude captures what you said, queues the work, does it on an hourly schedule, checks it, and brings back only what needs your eyes.
+A small system where you and Claude share a Notion workspace. You talk to your chief of staff. It captures what you said, queues the work, does it on an hourly schedule, checks it, and brings back only what needs your eyes.
 
 Open this repo in Claude Code, say "set up my Second Brain", answer a few questions, and Claude builds the whole thing in your Notion for you.
 
