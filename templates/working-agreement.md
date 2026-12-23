@@ -32,7 +32,7 @@ The one-page shared rulebook. Setup or an update fills in {{NAME}}, {{MY_RULES}}
 3. **Whoever settles an item closes it,** and writes the answer on the item itself.
 4. **A question makes sense on its own.** It names the project, gives the options and says why it matters.
 5. **A change is never lost.** It goes on the item, Changed is set to Yes, and only someone who has dealt with it clears that.
-6. **A finished report gets one line and a link.** Say it's ready, and put it on {{NAME}}'s to-do list. Don't go through its findings or ask about its recommendations until they've read it and bring it up. It stays open until they've read it.
+6. **A finished report gets one line and a link.** Say it's ready, and put it on the list with its link, waiting on {{NAME}} on screen. Don't go through its findings or ask about its recommendations until they've read it and bring it up. It stays open until they've read it.
 
 ## Small steps
 
