@@ -1,6 +1,6 @@
-# Chief of staff agent
+# Second Brain
 
-A Second Brain that helps you get things done, even the ones that stalled or feel too big. You talk to Claude or ChatGPT. It writes things down, does the work you approve on a schedule, checks it, and brings back only what needs you.
+It helps you get things done, even the ones that stalled or feel too big. You talk to your chief of staff, which is Claude or ChatGPT. It writes things down, does the work you approve on a schedule, checks it, and brings back only what needs you.
 
 **It's free with a paid Claude or ChatGPT account.** That's the one thing you need to pay for. The setup we recommend is built to fit the free plans of Notion and Google. You don't need GitHub, code or keys.
 
@@ -24,7 +24,7 @@ You can start with the first and move into Notion later. The files are shaped fo
 
 ## Set it up
 
-1. [Download the setup files](https://github.com/erikbettencourt/chief-of-staff-agent/archive/refs/heads/main.zip) and unzip them. You don't need a GitHub account.
+1. [Download the setup files](https://github.com/erikbettencourt/second-brain/archive/refs/heads/main.zip) and unzip them. You don't need a GitHub account.
 2. Make a folder called Second Brain and put the unzipped folder inside it.
 3. Open the Claude or ChatGPT desktop app and give it the Second Brain folder.
 4. Say "Read skills/setup/SKILL.md in the setup files and set up my Second Brain."

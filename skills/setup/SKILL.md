@@ -7,7 +7,7 @@ description: Sets up a Second Brain, adds a module, or moves one into Notion. Us
 
 You ask a few questions, build everything, and prove it works. Ask one question at a time, in plain words. Never save the person's answers in these setup files.
 
-If they already have a Second Brain, don't build another. Go to Adding a module, or to `homes/notion.md` for moving or upgrading.
+If they already have a Second Brain, don't build another. One made with 1.0 has a changelog line in its Working Agreement that names second-brain or chief-of-staff-agent, this project's old name. Go to Adding a module, or to `homes/notion.md` for moving or upgrading.
 
 ## 1. Ask
 
@@ -42,7 +42,7 @@ Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/no
 
 ## 3. Hand over
 
-Their part is two pastes, both ready to copy from the filled-in prompts page: the custom instructions, and the scheduled task with its connectors.
+Their part is two pastes. Give them one at a time, and wait until each is done. Both are ready to copy from the filled-in prompts page: the custom instructions, and the scheduled task with its connectors.
 
 If they don't use the Notion inbox, recommend connecting a to-do app (`homes/local.md`) and say it's worth doing. It still works without one.
 

@@ -24,9 +24,11 @@ Every open piece of work is one item on one list. This page works the same where
 
 Dates are written 2027-01-08. Times are {{TIMEZONE}}.
 
-**On screen** means {{NAME}} has to look at something. Everything else is **by voice**, which includes typing in a chat. **Held** means you agreed to wait.
+**On screen** means {{NAME}} has to look at something. Everything else is **by voice**, which includes typing in a chat. **Held** means you agreed to wait, or neither of you can do anything yet.
 
 Things only {{NAME}} can do don't get their own status. If one is blocking work, put it in Waits for on that item. Their other errands stay on their own to-do list.
+
+**One piece of work per item.** Two unrelated asks are two items, even if they came up together.
 
 ## Views
 
@@ -44,7 +46,7 @@ Things only {{NAME}} can do don't get their own status. If one is blocking work,
 ## An item's life
 
 1. **Raised.** Add it right away as Discussing, waiting on {{NAME}} by voice. Ideas from {{ASSISTANT}} go in as Suggested.
-2. **Approved.** Only once the topic is finished, the full request is in Notes, and {{NAME}} has said yes. Set Approved on, set Waiting on to {{ASSISTANT}}, and set Look again to tomorrow.
+2. **Approved.** Only once the topic is finished, the full request is in Notes, and {{NAME}} has said yes. Set Approved on, set Waiting on to {{ASSISTANT}}, and set Look again to tomorrow. Approved means now, so don't add dates or phases {{NAME}} didn't ask for.
 3. **In progress.** Set this the moment work starts. In Waits for, write your start time to the second, then when you were last at work: `Run 2027-01-08 14:00:07, last seen 14:00`. Read it back. If another run's start time is there, leave the item to it.
 4. **Needs review.** Fill in Open and Result, set Waiting on to {{NAME}}, and set Handed over. Look again is three days out.
 5. **Done or Dropped.** Clear Waiting on, Waits for and Look again. Keep Open and Result.

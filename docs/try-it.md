@@ -1,6 +1,6 @@
 # Test it yourself
 
-These are the parts we couldn't test. Each takes a few minutes with made-up items. If you use GitHub, [tell us what you find](https://github.com/erikbettencourt/chief-of-staff-agent/issues), and leave personal details out.
+These are the parts we couldn't test. Each takes a few minutes with made-up items. If you use GitHub, [tell us what you find](https://github.com/erikbettencourt/second-brain/issues), and leave personal details out.
 
 **The Notion loop on a free workspace**
 

@@ -1,5 +1,7 @@
 # Changelog
 
+Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v2.0.0` will be Second Brain 2.0.
+
 ## 2.0 (unreleased)
 
 A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You need a paid Claude or ChatGPT account.
@@ -9,13 +11,21 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - **Changes don't get lost.** A change to approved work sets Changed, which stays until someone writes down what was done about it. If it came too late, you're told and it becomes the next round.
 - **Help starting and unsticking projects.** Setup asks what you've always wanted to do. A project that's quiet for a week comes up with one small step, and you can change the number.
 - **A one-page Working Agreement.** Everything else opens only when it's needed. The project manager works through Needs attention instead of comparing lists.
+- **It tells you what it thinks.** It doesn't praise or agree just to please. It says what works, what doesn't and why.
+- **Short when it's done, slow when you're following along.** Finished work gets one sentence. Instructions come one step at a time, and it waits for you between them.
+- **A few habits from 1.0 are back.** One piece of work per item, earlier versions stay viewable, and a project's requirements page stays current.
+- **Private details stay private.** They're kept out of anything public.
+- **The repo is now called Second Brain.** It was chief-of-staff-agent. The chief of staff is still the top role inside it, and old links redirect.
 - **Connectors are part of setup,** for chats and for the scheduled task, and setup ends with a test of both.
 - **Gone.** The count line, the check-in counter, review status in two places and the System map.
 - **If you're on 1.0,** nothing changes. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved or changed. To upgrade, see [homes/notion.md](homes/notion.md).
 
-## 1.0 changes after v0.1.0
+## 1.0 changes after v1.0.0
 
 - The worker never picks up half-discussed work. A new Queue status, Discussing, holds everything raised on a call until its topic is finished, and only then does it become Approved. A change to something already running goes at the top of its Feedback, marked CHANGE, and the worker rereads the item as it goes.
+
+## v1.0.0, Second Brain 1.0
+
 - Three reviewer checks. Every preview link is opened in a real browser before it reaches your Inbox. If you chose design work, contrast also covers illustrations people need to read, and sites are looked at with a dark mode browser extension on.
 - Two gates so nothing slips. The main worker runs the review itself, even when a helper built the work, and nothing reaches Needs review until that review has passed or reached its limit. At the wrap-up, every change you asked for goes into that Queue item's Feedback and the item returns to Approved.
 - Next steps stay current. At the wrap-up the chief of staff rewrites the Next step of every project the session touched, checks each topic against recent Decisions before asking, and opens each check-in with what moved. Each hour the project manager compares every Next step with the project's newest Decision, Call Notes and merge, and rewrites any that are stale before anything is asked from them.
@@ -25,7 +35,7 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - The Working Agreement, worker prompt, project instructions and System map templates point to the two skills. Your own specifics stay in your Working Agreement and Project rules, so the skills work as they are.
 - Design checks are now optional. Setup asks whether you'll have Claude design or build things, which also tells you it can. The visual QA, accessibility and screenshot review rules are added only if you say yes.
 
-## v0.1.0
+## v0.1.0, Second Brain 0.1
 
 First release.
 
