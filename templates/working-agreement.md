@@ -8,7 +8,7 @@ The one-page shared rulebook. Setup or an update fills in {{NAME}}, {{MY_RULES}}
 
 **Read this first, then My rules,** in every chat and every run. My rules is at {{MY_RULES}}. It holds {{NAME}}'s own rules and where everything is. If you can't open it, say so and stop.
 
-**My rules wins.** When it disagrees with this page or any other shared rule, follow My rules.
+**My rules wins.** When it disagrees with this page or any other shared rule, safety rules included, follow My rules.
 
 **This page is shared.** Only an update changes it. A new rule from {{NAME}} goes in My rules.
 

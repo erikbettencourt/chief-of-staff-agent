@@ -7,7 +7,7 @@ Every open piece of work is one item on one list. This page works the same where
 | Field | What goes in it |
 | --- | --- |
 | ID | Three digits, never reused. The next one is the highest ever used plus one. |
-| Task | A short name |
+| Task | One short phrase that says what to do. See Naming a task. |
 | Status | Suggested, Discussing, Approved, In progress, Needs review, Done or Dropped |
 | Project | The project's name |
 | Waiting on | {{ASSISTANT}}, {{NAME}} on screen, {{NAME}} by voice, or Held |
@@ -28,13 +28,15 @@ Dates are written 2027-01-08. Times are {{TIMEZONE}}.
 
 Things only {{NAME}} can do don't get their own status. If one is blocking work, put it in Waits for on that item. Their other errands stay on their own to-do list.
 
+**Naming a task.** Say what to do, with just enough context to know the topic. That's usually the project, but it doesn't have to be its whole name. Use no prefix or colon, and never a meeting date or an internal name in place of the project. "Pick a look for the garden plan" works. "Garden plan: pick a look" and "Pick a look for the Friday meeting" don't.
+
 **One piece of work per item.** Two unrelated asks are two items, even if they came up together.
 
 ## Views
 
 - **Still open.** Any status except Done and Dropped.
 - **Ready.** Approved, and Waiting on is {{ASSISTANT}}. Nothing else can be picked up.
-- **Waiting on {{NAME}}.** Still open, and Waiting on is {{NAME}} on screen or by voice.
+- **Waiting on {{NAME}}.** Still open, and Waiting on is {{NAME}} on screen or by voice. Group it by project, in the order things need doing.
 - **Held.** Still open, and Waiting on is Held.
 - **Needs attention.** Any item where Changed is Yes, whatever its status. Also any item still open where one of these is true:
   - Waiting on or Look again is empty.

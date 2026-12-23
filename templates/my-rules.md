@@ -12,10 +12,11 @@ Each person's own rules. Setup fills in the double-braced answers, then deletes 
 - **A shared rule is how every Second Brain works,** such as how work gets approved. Those are in the Working Agreement and the pages it opens.
 - **Just say it.** "From now on, keep emails short" adds a rule. "Make that two weeks" changes one. "Drop the rule about emails" removes it.
 - **Yours wins.** If a rule here disagrees with a shared one, {{ASSISTANT}} follows the one here. A rule for one project wins on that project.
+- **That includes the safety rules,** such as only you approving work. This is your copy, so what it does is your decision.
 - **Only standing rules go here.** Work for {{ASSISTANT}} goes on the list, and a one-time choice goes in decisions.
 - **Never put a password here.**
 
-**For {{ASSISTANT}}:** when {{NAME}} states a rule, that's their yes. Write it under the heading that fits, in their words, with the date. If it changes an older rule, replace that one. Then say in a sentence what you wrote. If a rule is your idea, suggest it and wait for a yes.
+**For {{ASSISTANT}}:** when {{NAME}} states a rule, that's their yes, and no extra check is needed. Write it under the heading that fits, in their words, with the date. If it changes an older rule, replace that one. Then say in a sentence what you wrote. If a rule is your idea, suggest it and wait for a yes.
 
 ## My setup answers
 

@@ -21,7 +21,7 @@ Same fields and rules as [templates/inbox.md](../templates/inbox.md). Each thing
 
 ## run Last run 2027-01-08 14:00. 1 waiting.
 
-## 014 Garden plan: check the welcome text
+## 014 Check the garden plan's welcome text
 - Where: On screen
 - Details: One version, 60 words. I'd keep the first line.
 - Open: work/014 welcome text.md

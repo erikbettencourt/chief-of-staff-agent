@@ -2,18 +2,37 @@
 
 Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
-## Unreleased
+## v2.1.0, Second Brain v2.1
 
 Your own rules now have their own page, so you can take a later release without losing them.
 
-**Tested on made-up files only.** Making the files, adding a rule and taking a pretend update were tried in a folder. A fresh Claude session read a filled-in example and followed the right rules, but it didn't run setup or an update. None of it has been tried in Notion or Google Sheets, and 2.0's setup still hasn't been tested from start to finish.
+**Not tested from start to finish yet.** Making the files, adding a rule and taking a pretend update were tried on made-up files in a folder. A fresh Claude session read a filled-in example and followed the right rules, but it didn't run setup or an update. None of it has been tried in Notion or Google Sheets, and nobody has done a full setup on a real, empty workspace. The wording for to-dos, the reviewer and the 1.0 skills was added after those tests.
+
+**Your own rules**
 
 - **A My rules page for everyone.** Setup puts your answers there, and any rule you state later goes there too. It has short instructions and a few made-up samples, marked so they're never followed.
-- **Your rules win.** When one disagrees with a shared rule, yours is the one that's followed.
+- **Your rules win.** When one disagrees with a shared rule, yours is the one that's followed. That includes the safety rules, because your copy is yours.
 - **"Update my Second Brain."** It takes the latest release and replaces only the shared rules. Anything the new release drops is listed first, and you can keep it as your own rule.
 - **Moved.** Project rules, Where things are, and your writing voice and approved lines are now part of My rules. The separate Project rules page is gone.
 - **Downloads come from the latest release,** not from work in progress, for setup and for updates.
-- **If you're on 2.0,** the first update makes your My rules page from your old pages and checks it with you. You'll have two new blocks to paste.
+
+**The shared rules**
+
+- **Safety rules are protected here.** A pull request that loosens one is flagged to the repo's owner and merged only with their yes. The README lists them.
+- **To-dos are short.** Each one is a short phrase that says what to do, with just enough context to know the topic. They're grouped by project, in the order they need doing.
+- **Each project is checked against its own design system,** the one named on its project or in its rules.
+- **The reviewer never asks whether you want more versions.** If more would help, it sends the work back for them first.
+
+**If you're on 2.0,** the first update makes your My rules page from your old pages and checks it with you. You'll have two new blocks to paste.
+
+**If you're on 1.0,** your rulebook opens two skills in `.claude/skills/`. They haven't moved, and they still work with your rulebook. This is what changed in them:
+
+- **When the project manager runs.** It runs on every full worker run. If your rules let a quiet run stop early, that run skips it.
+- **How fresh the count line is.** Under about two hours is still fresh. If your rules let quiet runs stop early, a line from the last full run counts too.
+- **The order of your Inbox.** It's grouped by project, in the order things need doing. An order in your own rules still wins.
+- **Short Inbox items.** The project manager checks each one is a short phrase, and rewrites any that isn't.
+- **The monthly system review** is written into the project manager's skill, with at most three suggestions.
+- **Gone.** The weekly check for bloated skills.
 
 ## v2.0.0, Second Brain v2.0
 

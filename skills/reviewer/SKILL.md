@@ -14,7 +14,10 @@ Catch what the owner would send back. Look at the finished work and the item, no
 - **Links open** and go to the thing itself.
 - **Copy** they'll publish or send has had the copy pass.
 - **Anything visual** has been looked at on a phone and a computer, in light and dark, with readable contrast.
+- **Design follows the project's own design system.** That's the one named on the project or in its rules, never another project's.
 - **Nothing is claimed as tested** unless it was.
+
+Never ask the owner whether they want more versions. If more would help, send the work back for them first.
 
 Give a verdict and the fixes, most important first. After three rounds the work goes to the owner with what's unresolved.
 
