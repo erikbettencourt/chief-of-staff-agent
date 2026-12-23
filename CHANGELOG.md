@@ -7,7 +7,8 @@ Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and thr
 - **Settled questions don't come back.** Every question for you is checked against the project's past decisions before it's asked, and again before a check-in. The question carries a note saying what it was checked against. If nobody has checked one yet, it waits on the list instead of being asked or dropped.
 - **Shorter confirmations.** When something's done, you hear one sentence, wrap-ups included. It doesn't list the changes or repeat what you just talked about.
 - **Reports wait for you to read them.** When a report is ready, you hear so in one line and it goes on your to-do list with a link. Nobody goes through it with you or asks about its recommendations until you've read it and bring it up.
-- **If you're on 1.0,** the question check and the report rule are in both skills in `.claude/skills/`, so you get them too. Your own rulebook still decides how confirmations sound.
+- **Recommendations are vetted first.** Before you hear one, it's checked against what you already have, your rules and past decisions. It says what exists, what would change and what you'd notice. One that's already covered, already settled or asks for nothing is dropped. This one hasn't been tried in a real chat or run.
+- **If you're on 1.0,** the question check and the report rule are in both skills in `.claude/skills/`, so you get them too. The project manager there also holds any recommendation nobody has checked. Your own rulebook still decides how confirmations sound.
 
 ## v2.1.0, Second Brain v2.1
 

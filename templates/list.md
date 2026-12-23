@@ -79,6 +79,18 @@ A question for {{NAME}} is checked before it goes on the list, whoever writes it
 
 **An answer closes the question everywhere,** in the same conversation. Take it off the list item, the briefing, the inbox and the page it came from.
 
+## Checking a recommendation
+
+Whoever writes a recommendation checks it before {{NAME}} hears it, reports included.
+
+1. **Open the real thing.** Look at the file, page or rule it would change. Don't go by a summary or by memory.
+2. **Look for an earlier answer,** the same way as for a question.
+3. **Drop it** if it's already covered, already settled with nothing new, or asks for nothing.
+4. **Write it with three facts:** what exists today, what would change and what {{NAME}} would notice.
+5. **Add a check note,** as for a question.
+
+**No check note?** It's held, and nobody raises it until it's been checked.
+
 ## Changing something already approved
 
 **Whoever hears the change** does this, in order:
