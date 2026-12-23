@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="t-hunt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clue screen, round 3</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--head:var(--sans)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.t-hub{--bg:light-dark(#F4F1EC,#1B1816);--card:light-dark(#FFFFFF,#262220);--fill:light-dark(#E9E2D9,#342E2A);--ink:light-dark(#2A2421,#F1EBE4);--quiet:light-dark(#675C54,#B9AEA4);--line:light-dark(#DAD1C6,#443C36);--acc:light-dark(#8A3350,#EBA5B9);--onacc:light-dark(#FFFFFF,#2B0F18)}
+.t-hunt{--bg:light-dark(#FAF3EB,#122028);--card:light-dark(#FFFFFF,#1B2D37);--fill:light-dark(#F0E4D6,#274050);--ink:light-dark(#17303C,#EDF3F5);--quiet:light-dark(#546670,#AFC1CA);--line:light-dark(#E2D5C5,#35505F);--acc:light-dark(#17536B,#93D0E6);--onacc:light-dark(#FFFFFF,#0D2530);--pop:light-dark(#F0793A,#F58F57);--onpop:#2B1204}
+.t-budget{--bg:light-dark(#F6F3F0,#191817);--card:light-dark(#FFFFFF,#252322);--fill:light-dark(#E9E5EC,#35323F);--ink:light-dark(#25232E,#F0EDF2);--quiet:light-dark(#625E6C,#B6B0BF);--line:light-dark(#DDD7DA,#43404A);--acc:light-dark(#454191,#BDB8F6);--onacc:light-dark(#FFFFFF,#1A1840)}
+.t-potter{--bg:light-dark(#F0EDE9,#181A1C);--card:light-dark(#FBFAF8,#23272A);--fill:light-dark(#E2DDD6,#30363A);--ink:light-dark(#23282B,#ECEBE8);--quiet:light-dark(#5E6366,#B0B5B8);--line:light-dark(#D3CDC5,#3E454A);--acc:light-dark(#2C5569,#A2CADF);--onacc:light-dark(#FFFFFF,#10242E);--head:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+.t-events{--bg:light-dark(#F7F1EC,#1D1715);--card:light-dark(#FFFCFA,#29211E);--fill:light-dark(#F0E2D8,#3A2D28);--ink:light-dark(#33231D,#F5EBE5);--quiet:light-dark(#6E5A51,#C2AFA5);--line:light-dark(#E3D3C8,#4B3B35);--acc:light-dark(#9A3A20,#F3AB92);--onacc:light-dark(#FFFFFF,#33110A)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0;letter-spacing:-.015em}h1{font-size:clamp(30px,5vw,44px)}h2{font-size:24px}h3{font-size:18px}
+p{margin:0;text-wrap:pretty}a{color:var(--acc);text-underline-offset:3px}img{max-width:100%;height:auto;display:block}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+.ic{width:20px;height:20px;flex:none;fill:currentColor;vertical-align:-4px}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:max(16px,3vw)}
+.bar{border-bottom:1px solid var(--line);font-size:14px}.bar .wrap{display:flex;gap:4px 8px;flex-wrap:wrap;align-items:center;padding-block:6px}.bar a{display:inline-flex;align-items:center;min-height:36px}.bar span{color:var(--quiet)}
+main{padding-block:32px 56px}.lede{font-size:18px;color:var(--quiet);max-width:62ch;margin-top:12px}
+.stack{display:grid;gap:16px}section{margin-top:40px}section>h2{margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.quiet{color:var(--quiet)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--onacc);font-weight:650;text-decoration:none}
+.btn.two{background:transparent;color:var(--acc)}.btn.txt{background:transparent;border-color:transparent;color:var(--acc)}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid var(--quiet);font-size:13px;font-weight:600;white-space:nowrap}.tag.hot{background:var(--acc);border-color:var(--acc);color:var(--onacc)}.tag.on{background:var(--fill);border-color:var(--fill)}
+.quote{font-size:20px;line-height:1.4;font-family:var(--head)}
+.foot{border-top:1px solid var(--line);color:var(--quiet);font-size:14px}.foot .wrap{padding-block:18px}
+.scroll{overflow-x:auto}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Sample set"><div class="wrap"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><a href="../index.html">Sample projects</a><span aria-hidden="true">/</span><a href="project.html">Park scavenger hunt</a><span aria-hidden="true">/</span><span aria-current="page">Clue screen, round 3</span></div></nav>
+<style>.phone{width:100%;max-width:380px;background:var(--bg);border:1px solid var(--line);border-radius:26px;box-shadow:0 0 0 7px var(--card),0 0 0 8px var(--line),0 18px 40px -18px #0006;overflow:hidden;display:flex;flex-direction:column;min-height:620px}
+.top{display:flex;align-items:center;gap:8px;min-height:56px;padding:6px 16px;border-bottom:1px solid var(--line);font-weight:650}.top>.btn:last-child{margin-left:auto}
+.ib{display:grid;place-items:center;width:44px;height:44px;margin-left:-12px;background:none;border:0;border-radius:10px;color:var(--ink)}
+.scr{flex:1;display:flex;flex-direction:column;gap:14px;padding:20px 18px}.scr h3{font-size:24px}.push{margin-top:auto}
+.clue{background:var(--pop);color:var(--onpop);border-radius:16px;padding:22px 20px;font-size:25px;line-height:1.28;font-weight:650;letter-spacing:-.01em;text-wrap:pretty}
+.dots{display:flex;gap:6px}.dots i{flex:1;height:8px;border-radius:9px;background:var(--fill)}.dots i.y{background:var(--pop)}
+.row{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:10px 14px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px}.row .ic:first-child{width:24px;height:24px}.row b{display:block;line-height:1.25}.row small{font-size:14px;color:var(--quiet)}.row>:last-child:not(:nth-child(2)){margin-left:auto}
+.note{background:var(--fill);border-radius:12px;padding:12px 14px}
+.badge{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--fill);color:var(--quiet);margin-inline:auto}.badge .ic{width:36px;height:36px}.badge.y{background:var(--pop);color:var(--onpop)}
+
+.pair{display:grid;gap:36px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));justify-items:center;max-width:860px}.pair article{width:100%;max-width:380px;display:grid;gap:16px}.pair .phone{min-height:520px}.ctl{position:sticky;top:0;z-index:2;background:var(--bg);padding-block:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.shut{flex:1;display:grid;place-content:center;text-align:center;gap:8px;background:var(--fill);padding:20px}</style>
+<main class="wrap"><h1>Your clue is still there when you come back</h1>
+<section class="card stack" style="max-width:860px;margin-top:20px"><p class="quote">“When someone closes the app halfway, bring back the clue they were on. Don’t make them start over.”</p><p class="quiet">Feedback on round 2</p></section>
+<section style="margin-top:20px"><div class="ctl"><button class="btn" id="b">Close the app</button><span class="quiet" id="s" aria-live="polite">Both phones are on clue 2, with two signs found.</span></div>
+<div class="pair"><article><h2>Before, round 2</h2><div class="phone" id="p0"></div></article><article><h2>After, round 3</h2><div class="phone" id="p1"></div></article></div></section>
+<section style="max-width:70ch" class="stack"><h2 style="margin:0">What changed</h2><p><b>The clue saves as soon as it opens.</b> There is no save button and nothing to remember.</p><p><b>One line says where you are.</b> “Welcome back” shows once, then goes away with the next tap.</p><p><b>The other clues are one tap back.</b> Coming back to a clue doesn’t lock anyone into it.</p><p><a href="app.html">Try it in the app</a></p></section></main>
+<div hidden id="t-clue"><div class="top"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><span>Clue 2</span></div><div class="scr"><p class="note wb"><b>Welcome back.</b> You were on this clue.</p><p class="clue">Stand on me and the stream goes under your shoes. I bend in the middle for no good reason.</p><div class="push stack"><div class="dots"><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i></div><p class="small quiet">2 of 6 signs found</p></div></div></div>
+<div hidden id="t-home"><div class="top"><span>Thistledown Park</span></div><div class="scr" style="gap:8px"><h3>Pick any clue to start</h3><div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="small quiet">0 of 6 signs found</p><div class="row"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></svg><span><b>Clue 1</b><small>I have eight posts and a roof…</small></span></div><div class="row"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></svg><span><b>Clue 2</b><small>Stand on me and the stream…</small></span></div><div class="row"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/></svg><span><b>Clue 3</b><small>Ropes are tied to me all day…</small></span></div></div></div>
+<div hidden id="t-shut"><div class="shut"><h3>App closed</h3><p class="quiet">Time for a snack break.</p></div></div>
+<script>{const $=i=>document.getElementById(i),h=i=>$('t-'+i).innerHTML;let n=0;
+const M=[['Close the app','Both phones are on clue 2, with two signs found.'],['Open it again','The app is closed on both phones.'],['Start again','Before, everything was lost. After, the same clue is back.']];
+const draw=()=>{const a=[['clue','clue'],['shut','shut'],['home','clue']][n];[0,1].forEach(i=>{$('p'+i).innerHTML=h(a[i]);const w=$('p'+i).querySelector('.wb');if(w)w.hidden=n!==2});$('b').textContent=M[n][0];$('s').textContent=M[n][1]};
+$('b').onclick=()=>{n=(n+1)%3;draw()};draw()}</script>
+
+<footer class="foot"><div class="wrap">Made-up sample. No real people, places, prices or accounts.</div></footer>
+</body>
+</html>

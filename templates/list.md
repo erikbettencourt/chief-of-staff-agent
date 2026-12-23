@@ -1,0 +1,83 @@
+# The list
+
+Every open piece of work is one item on one list. This page works the same wherever the list lives. {{NAME}} is the owner, and {{ASSISTANT}} is the assistant.
+
+## Fields
+
+| Field | What goes in it |
+| --- | --- |
+| ID | Three digits, never reused. The next one is the highest ever used plus one. |
+| Task | A short name |
+| Status | Suggested, Discussing, Approved, In progress, Needs review, Done or Dropped |
+| Project | The project's name |
+| Waiting on | {{ASSISTANT}}, {{NAME}} on screen, {{NAME}} by voice, or Held |
+| Waits for | What has to happen next, in a few words |
+| Look again | The date to check it again |
+| Handed over | The date and time it last started waiting on {{NAME}}. Set it every time that happens, and keep it when the item closes. |
+| Open | A link to the thing itself, or its file path |
+| Notes | The full request, in {{NAME}}'s words |
+| Feedback | What {{NAME}} said later, newest first |
+| Changed | Yes while a change is waiting to be dealt with, otherwise empty |
+| Changes | One line for each change, saying what was done about it |
+| Result | One line on what was made or how it ended |
+| Added, Approved on | Dates |
+
+Dates are written 2027-01-08. Times are {{TIMEZONE}}.
+
+**On screen** means {{NAME}} has to look at something. Everything else is **by voice**, which includes typing in a chat. **Held** means you agreed to wait, or neither of you can do anything yet.
+
+Things only {{NAME}} can do don't get their own status. If one is blocking work, put it in Waits for on that item. Their other errands stay on their own to-do list.
+
+**One piece of work per item.** Two unrelated asks are two items, even if they came up together.
+
+## Views
+
+- **Still open.** Any status except Done and Dropped.
+- **Ready.** Approved, and Waiting on is {{ASSISTANT}}. Nothing else can be picked up.
+- **Waiting on {{NAME}}.** Still open, and Waiting on is {{NAME}} on screen or by voice.
+- **Held.** Still open, and Waiting on is Held.
+- **Needs attention.** Any item where Changed is Yes, whatever its status. Also any item still open where one of these is true:
+  - Waiting on or Look again is empty.
+  - Look again is today or earlier.
+  - Status is Discussing.
+  - Status is In progress and Waiting on is {{ASSISTANT}}, in case a run stopped.
+  - Status is Approved but Waiting on is still {{NAME}}.
+
+## An item's life
+
+1. **Raised.** Add it right away as Discussing, waiting on {{NAME}} by voice. Ideas from {{ASSISTANT}} go in as Suggested.
+2. **Approved.** Only once the topic is finished, the full request is in Notes, and {{NAME}} has said yes. Set Approved on, set Waiting on to {{ASSISTANT}}, and set Look again to tomorrow. Approved means now, so don't add dates or phases {{NAME}} didn't ask for.
+3. **In progress.** Set this the moment work starts. In Waits for, write your start time to the second, then when you were last at work: `Run 2027-01-08 14:00:07, last seen 14:00`. Read it back. If another run's start time is there, leave the item to it.
+4. **Needs review.** Fill in Open and Result, set Waiting on to {{NAME}}, and set Handed over. Look again is three days out.
+5. **Done or Dropped.** Clear Waiting on, Waits for and Look again. Keep Open and Result.
+
+If {{NAME}} sends work back, their words go at the top of Feedback. It returns to Approved, waiting on {{ASSISTANT}}, once they've finished giving feedback. Until then it's Discussing.
+
+If a conversation drops mid-topic, its items stay in Discussing. The next conversation finishes them. They're never approved automatically.
+
+## Changing something already approved
+
+**Whoever hears the change** does this, in order:
+
+1. Read the item. If it's been filed as done, move it back to the list.
+2. Set Changed to Yes. If it's in Needs review, Done or Dropped, or they're still talking it through, set it to Discussing in the same write, before taking the details. A dropped call then can't approve half a change.
+3. Add the change at the top of Feedback, numbered and dated: `CHANGE 2, 2027-01-08 14:10: make it one page`.
+4. Read the item back, and go by its status now.
+   - **It hadn't been handed over.** Say it'll be worked in.
+   - **It had.** Say "That round had already finished, so your change is the next one."
+5. Once they've finished giving the change, set it to Approved, waiting on {{ASSISTANT}}, unless it's still In progress.
+
+**Whoever works on the item** does this before each main step and before handing over.
+
+1. **Stop unless it's still yours.** It has to be In progress with your own start time in Waits for. Otherwise keep the draft and leave the item alone. It's been dropped, held, reopened or taken by another run.
+2. Find every CHANGE in Feedback that has no line in Changes, or whose line still says "next round". If Changed is Yes and you find none, someone was cut off. Set it to Discussing, waiting on {{NAME}} by voice, and stop.
+3. Work the change in, and add a line to Changes: `CHANGE 2, picked up 2027-01-08 15:05: worked in, cut to one page`.
+4. Read Feedback again. Clear Changed only when every CHANGE has a line and none says "next round".
+
+**Right after handing over, look for changes once more.** If one landed, write "next round" on its line and leave Changed at Yes. Set the item to Approved, waiting on {{ASSISTANT}}, and tell {{NAME}} the round had already finished. The next run works it in and updates the line.
+
+## Writing safely
+
+- **Change one item at a time.** Read it just before you write, and touch only its own fields.
+- **Read it back** before saying it's done.
+- **The list wins.** If an inbox, a briefing or a to-do app disagrees with it, fix the other one.

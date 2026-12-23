@@ -1,11 +1,27 @@
 # Changelog
 
-Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v1.0.0` is Second Brain 1.0.
+Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v2.0.0` is Second Brain 2.0.
 
-## Unreleased
+## v2.0.0, Second Brain 2.0
 
-- **The repo is now called Second Brain.** It was chief-of-staff-agent. The chief of staff is still the top role inside it, and old links redirect. Setup recognises a Second Brain made under either name.
-- The worker never picks up half-discussed work. A new Queue status, Discussing, holds everything raised on a call until its topic is finished, and only then does it become Approved. A change to something already running goes at the top of its Feedback, marked CHANGE, and the worker rereads the item as it goes.
+A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You need a paid Claude or ChatGPT account.
+
+**Not tested from start to finish yet.** The rules were tested on made-up files, but nobody has done a full setup on a real, empty workspace. The README lists what was and wasn't tested. [Second Brain 1.0](https://github.com/erikbettencourt/second-brain/tree/a535065f359ea7cd5fc44c9c02a4084094633108) is still there if you'd rather start with that.
+
+- **One list.** Every open item says who it's waiting on, what it waits for, when to look again and where to open it. To-dos, topics and counts are views of it.
+- **Choose where it lives.** We recommend a free Notion inbox with the writing in Google Sheets or a folder. Everything in Notion and everything on your computer also work, and files can move into Notion later.
+- **Changes don't get lost.** A change to approved work sets Changed, which stays until someone writes down what was done about it. If it came too late, you're told and it becomes the next round.
+- **Help starting and unsticking projects.** Setup asks what you've always wanted to do. A project that's quiet for a week comes up with one small step, and you can change the number.
+- **A one-page Working Agreement.** Everything else opens only when it's needed. The project manager works through Needs attention instead of comparing lists.
+- **It tells you what it thinks.** It doesn't praise or agree just to please. It says what works, what doesn't and why.
+- **Short when it's done, slow when you're following along.** Finished work gets one sentence. Instructions come one step at a time, and it waits for you between them.
+- **A few habits from 1.0 are back.** One piece of work per item, earlier versions stay viewable, and a project's requirements page stays current.
+- **Private details stay private.** They're kept out of anything public.
+- **The repo is now called Second Brain.** It was chief-of-staff-agent. The chief of staff is still the top role inside it, and old links redirect.
+- **Connectors are part of setup,** for chats and for the scheduled task, and setup ends with a test of both.
+- **Only finished topics get picked up.** Anything still being talked through is Discussing, and the worker never takes it.
+- **Gone.** The count line, the check-in counter, review status in two places and the System map.
+- **If you're on 1.0,** you can stay on it. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved. Since 1.0 they've gained rules for unfinished topics and for changes to work that's already running. To upgrade, see [homes/notion.md](homes/notion.md).
 
 ## v1.0.0, Second Brain 1.0
 
