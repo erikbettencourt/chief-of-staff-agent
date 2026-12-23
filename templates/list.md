@@ -67,11 +67,13 @@ A question for {{NAME}} is checked before it goes on the list, whoever writes it
    - **Partly answered.** Ask only the part that's left, and say what's already decided.
    - **Nothing found.** It's a real question, so ask it.
    - **Unclear, or two answers disagree.** Ask once, and quote the earlier answer.
-3. **Write a check note** at the end of the question: `Checked 2027-01-08 14:10: garden plan decisions, and "raised beds" in decisions and notes. Nothing settles it.`
+3. **Write a check note** at the end of the question, with the real time: `Checked 2027-01-08 14:10: garden plan decisions, and "raised beds" in decisions and notes. Nothing settles it.`
 
-**No check note?** Write `Not checked yet` on it. It stays on the list and still counts, but nobody asks it until it's been checked. Never drop it for that.
+**Keep the question on its list item,** in Waits for, with its check note. The briefing is rewritten every run, so a question that's only there gets lost.
 
-**Check again only when something's new.** That's when the project has a decision or note newer than the check note, or a newer one anywhere uses the topic's words.
+**No check note?** Write `Not checked yet` on it. It stays on the list and still counts, but nobody asks it, in a chat or the inbox, until it's been checked. Never drop it for that.
+
+**Check again only when something's new.** That's when the project has a decision or note newer than the check note, or a newer one anywhere uses the topic's words. Dates often have no time, so the same day counts as newer.
 
 **An answer closes the question everywhere,** in the same conversation. Take it off the list item, the briefing, the inbox and the page it came from.
 
