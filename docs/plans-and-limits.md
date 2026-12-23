@@ -29,7 +29,7 @@ A block is a paragraph, a list line, a page or a database. We assume a table row
 | --- | --- | --- | --- |
 | Notion inbox, rows reused | About 23 (a page, a database and 21 rows) | About 0 | It shouldn't run out |
 | Notion inbox, a new row each time | About 23 | 300, at 10 a day | About 16 months |
-| Everything in Notion | About 260 (mostly the rules) | About 6,000 | Under a month |
+| Everything in Notion | About 290 (mostly the rules) | About 6,000 | Under a month |
 
 The everything in Notion row assumes 60 items a month, 60 finished pieces of 30 blocks, 30 conversations of 15 blocks, and a 5-block briefing rewritten 720 times. The briefing is more than half of that. Updating it in place could bring the total to about 2,400 a month, or roughly two months.
 

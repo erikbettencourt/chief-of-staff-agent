@@ -8,7 +8,7 @@ If the list itself lives in Notion, skip this page. The Waiting on {{NAME}} view
 
 | Field | What goes in it |
 | --- | --- |
-| What I need | One short line naming the project and what's needed |
+| What I need | One short phrase, named the way the list names a task |
 | Ref | The item's ID. Empty means the row is free. |
 | Where | On screen or By voice |
 | Details | Enough to answer without looking anything up: the options, why it matters, a suggestion |
@@ -56,7 +56,7 @@ For each row with an Answer:
 
 1. Clear rows whose item no longer waits on them or has been handed over again, unless the row has an answer or a comment.
 2. Work out what's waiting on {{NAME}} from the list. Skip anything already there with the same Handed over.
-3. Write each new thing into a completely empty row. Never reuse a row cleared in this same run, because {{NAME}} may still have it open on their phone. Add a row only if none are free.
+3. Write each new thing into a completely empty row. Never reuse a row cleared in this same run, because {{NAME}} may still have it open on their phone. Add a row only if none are free. Go one project at a time, in the order things need doing.
 4. Update the "run" row.
 
 **Reuse rows, never delete and re-add them.** A free Notion workspace may cap how many blocks you can ever make, and deleting doesn't give any back. Never write in a row's page body, for the same reason.

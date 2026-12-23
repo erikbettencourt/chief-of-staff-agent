@@ -11,14 +11,16 @@ The list is the heart of it. Everything else is a light store beside it. Fields 
 | Finished work | Name, Type, Project, Item, Link | The work itself. Review status lives on the list only. |
 | Briefing | A few lines, rewritten each run | From [templates/briefing.md](../templates/briefing.md) |
 | Inbox | See [templates/inbox.md](../templates/inbox.md) | A Notion table, an Inbox tab in Google Sheets, `inbox.md`, or a view when the list is in Notion |
-| Rules | Everything in `templates/` and `skills/`, except setup | Filled in with the person's answers |
+| My rules | From [templates/my-rules.md](../templates/my-rules.md) | The person's own rules and setup answers. Kept apart from Rules, so an update can't touch it. |
+| Rules | The other files in `templates/`, except the briefing, and everything in `skills/`, except setup | Shared by everyone, and replaced by an update |
 
 ## The shape in files
 
 ```
 Second Brain/
-  AGENTS.md         "Read rules/working-agreement.md first."
+  AGENTS.md         "Read rules/working-agreement.md first, then my-rules.md."
   CLAUDE.md         "@AGENTS.md"
+  my-rules.md       their own rules, never replaced
   list.md           open items
   done.md           closed items, moved here after a week
   projects.md
@@ -27,7 +29,7 @@ Second Brain/
   inbox.md          only if you don't use Notion for the inbox
   notes/            2027-01-08 garden plan.md
   work/             finished work, one file or folder each
-  rules/            working-agreement.md, list.md, inbox.md, worker.md and the rest
+  rules/            the shared rules: working-agreement.md, list.md, worker.md and the rest
 ```
 
 Every item and project is a heading with one line per field, always in the same order, with empty fields left in. That's what makes moving to Notion clean.
@@ -54,16 +56,17 @@ Every item and project is a heading with one line per field, always in the same 
 
 ## The shape in Google Sheets
 
-One sheet called Second Brain, with a tab for List, Done, Projects, Decisions, Notes, Finished work, Briefing and Rules. Add one called Inbox if you don't use Notion. The first row of each tab holds the field names. ID is a column of plain text, so 014 keeps its zero.
+One sheet called Second Brain, with a tab for List, Done, Projects, Decisions, Notes, Finished work, Briefing, My rules and Rules. Add one called Inbox if you don't use Notion. The first row of each tab holds the field names. ID is a column of plain text, so 014 keeps its zero.
 
 - **Find a row by its ID,** never by its row number, because rows move.
 - **Change only the cells you mean to,** never the whole tab.
 - **Rules has two columns,** Page and Rule, with one rule per row. A run reads only the pages it needs.
+- **My rules has three columns,** Section, Rule and Added, with every line of the page in its own row. Read the whole tab each time.
 - **Long finished work** is a Google Doc in a Drive folder called Second Brain, linked from the Finished work tab.
 
 ## The shape in Notion
 
-One database each for the List, Projects, Decisions, Notes and Finished work, at the top level of one page called Second Brain. The briefing and rules are pages.
+One database each for the List, Projects, Decisions, Notes and Finished work, at the top level of one page called Second Brain. The briefing, My rules and each shared rule are pages of their own.
 
 | Field | Notion type |
 | --- | --- |

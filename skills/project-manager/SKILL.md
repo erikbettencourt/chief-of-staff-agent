@@ -27,7 +27,7 @@ Then check three things the view can't see.
 
 ## Once a week, on the first run on or after Monday
 
-- **Repeats.** If the owner gave the same feedback twice, suggest a rule.
+- **Repeats.** If the owner gave the same feedback twice, suggest it for My rules, with the exact wording on the item.
 - **Spot check.** Read three open items. Is each one really waiting on who it says?
 - **Tidy.** Move items closed over a week ago, with Changed empty, from the list to the done list, if the home has one.
 - **One improvement at most,** as a Suggested item.
@@ -36,4 +36,4 @@ Write "Weekly pass done" with the date in the briefing, so it runs once.
 
 ## Never
 
-Approve anything new, change the Working Agreement, message anyone, or close an item that isn't clearly settled.
+Approve anything new, change the Working Agreement or My rules, message anyone, or close an item that isn't clearly settled.

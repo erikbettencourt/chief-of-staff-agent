@@ -27,7 +27,7 @@ Do this before building, because each scheduled run needs the same connections a
 
 ## Build
 
-1. Create the stores in your Sheet or folder ([core/stores.md](../core/stores.md)).
+1. Create the stores in your Sheet or folder ([core/stores.md](../core/stores.md)). Your own rules go there too, in a My rules tab or `my-rules.md`, not in Notion.
 2. In Notion, make one page called Second Brain inbox. In it, make one database called Inbox with the fields in [templates/inbox.md](../templates/inbox.md). Where and Answer are selects, Open is a URL, and the rest is text.
 3. Add 20 empty rows, plus the "run" row. Leave every row's page body empty.
 4. Make a view called Waiting on me that hides rows with an empty Ref, sorted by Handed over.
