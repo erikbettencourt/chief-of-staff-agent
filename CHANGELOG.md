@@ -21,7 +21,7 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - **Connectors are part of setup,** for chats and for the scheduled task, and setup ends with a test of both.
 - **Only finished topics get picked up.** Anything still being talked through is Discussing, and the worker never takes it.
 - **Gone.** The count line, the check-in counter, review status in two places and the System map.
-- **If you're on 1.0,** nothing changes. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved or changed. To upgrade, see [homes/notion.md](homes/notion.md).
+- **If you're on 1.0,** you can stay on it. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved. Since 1.0 they've gained rules for unfinished topics and for changes to work that's already running. To upgrade, see [homes/notion.md](homes/notion.md).
 
 ## v1.0.0, Second Brain 1.0
 
