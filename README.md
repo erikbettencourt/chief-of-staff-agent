@@ -26,7 +26,7 @@ You can start with the first and move into Notion later. The files are shaped fo
 
 **This version is new.** Nobody has tested the whole setup from start to finish yet, so expect a rough edge or two. [What's been tested](#whats-been-tested) has the details. If you'd rather use the older version, which runs on Claude Code and Notion, [download 1.0](https://github.com/erikbettencourt/second-brain/archive/a535065f359ea7cd5fc44c9c02a4084094633108.zip) and follow its README.
 
-1. [Download the setup files](https://github.com/erikbettencourt/second-brain/archive/refs/heads/main.zip) and unzip them. You don't need a GitHub account.
+1. Open the [latest release](https://github.com/erikbettencourt/second-brain/releases/latest), download **Source code (zip)** at the bottom and unzip it. You don't need a GitHub account.
 2. Make a folder called Second Brain and put the unzipped folder inside it.
 3. Open the Claude or ChatGPT desktop app and give it the Second Brain folder.
 4. Say "Read skills/setup/SKILL.md in the setup files and set up my Second Brain."
@@ -47,7 +47,7 @@ Setup ends with a test that goes from your phone to your list and back. It isn't
 
 An update replaces only the shared rules. It never changes My rules, your list or your work.
 
-1. [Download the setup files](https://github.com/erikbettencourt/second-brain/archive/refs/heads/main.zip) again and unzip them into your Second Brain folder, in place of the old ones. With Sheets or Notion, you can attach the zip to a chat.
+1. Open the [latest release](https://github.com/erikbettencourt/second-brain/releases/latest), download **Source code (zip)** and unzip it into your Second Brain folder, in place of the old setup files. With Sheets or Notion, you can attach the zip to a chat.
 2. Say "Read skills/setup/SKILL.md in the new setup files and update my Second Brain."
 3. Look over what the new version drops or changes. You can keep anything as your own rule, and nothing changes until you say yes.
 

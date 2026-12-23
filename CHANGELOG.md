@@ -10,8 +10,9 @@ Your own rules now have their own page, so you can take a later release without 
 
 - **A My rules page for everyone.** Setup puts your answers there, and any rule you state later goes there too. It has short instructions and a few made-up samples, marked so they're never followed.
 - **Your rules win.** When one disagrees with a shared rule, yours is the one that's followed.
-- **"Update my Second Brain."** It replaces only the shared rules. Anything the new release drops is listed first, and you can keep it as your own rule.
+- **"Update my Second Brain."** It takes the latest release and replaces only the shared rules. Anything the new release drops is listed first, and you can keep it as your own rule.
 - **Moved.** Project rules, Where things are, and your writing voice and approved lines are now part of My rules. The separate Project rules page is gone.
+- **Downloads come from the latest release,** not from work in progress, for setup and for updates.
 - **If you're on 2.0,** the first update makes your My rules page from your old pages and checks it with you. You'll have two new blocks to paste.
 
 ## v2.0.0, Second Brain v2.0

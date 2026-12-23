@@ -56,4 +56,4 @@ If decisions keep piling up on a project with no requirements page, suggest one 
 
 If they said how they do or don't like to work, suggest it as a rule. Add it to My rules only with their yes.
 
-If they say "update my Second Brain", ask for the newest setup files and follow Updating in their `skills/setup/SKILL.md`.
+If they say "update my Second Brain", ask for the setup files from the latest release and follow Updating in their `skills/setup/SKILL.md`.
