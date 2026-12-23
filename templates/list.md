@@ -57,6 +57,24 @@ If {{NAME}} sends work back, their words go at the top of Feedback. It returns t
 
 If a conversation drops mid-topic, its items stay in Discussing. The next conversation finishes them. They're never approved automatically.
 
+## Checking a question
+
+A question for {{NAME}} is checked before it goes on the list, whoever writes it.
+
+1. **Look in two places.** Read every decision on that project, whatever its date. Then search all decisions and notes for the topic's own words, because some aren't linked to the project. Never read the whole history.
+2. **Sort what you find.**
+   - **Answered.** Don't ask. Use the answer.
+   - **Partly answered.** Ask only the part that's left, and say what's already decided.
+   - **Nothing found.** It's a real question, so ask it.
+   - **Unclear, or two answers disagree.** Ask once, and quote the earlier answer.
+3. **Write a check note** at the end of the question: `Checked 2027-01-08 14:10: garden plan decisions, and "raised beds" in decisions and notes. Nothing settles it.`
+
+**No check note?** Write `Not checked yet` on it. It stays on the list and still counts, but nobody asks it until it's been checked. Never drop it for that.
+
+**Check again only when something's new.** That's when the project has a decision or note newer than the check note, or a newer one anywhere uses the topic's words.
+
+**An answer closes the question everywhere,** in the same conversation. Take it off the list item, the briefing, the inbox and the page it came from.
+
 ## Changing something already approved
 
 **Whoever hears the change** does this, in order:

@@ -2,6 +2,12 @@
 
 Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
+## Unreleased
+
+- **Settled questions don't come back.** Every question for you is checked against the project's past decisions before it's asked, and again before a check-in. The question carries a note saying what it was checked against. If nobody has checked one yet, it waits on the list instead of being asked or dropped.
+- **Shorter confirmations.** When something's done, you hear one sentence, wrap-ups included. It doesn't list the changes or repeat what you just talked about.
+- **If you're on 1.0,** the question check is in both skills in `.claude/skills/`, so you get it too. Your own rulebook still decides how confirmations sound.
+
 ## v2.1.0, Second Brain v2.1
 
 Your own rules now have their own page, so you can take a later release without losing them.
