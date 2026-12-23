@@ -1,6 +1,6 @@
 ---
 name: project-manager
-description: The project manager's run order. A fresh agent runs it on every full worker run, to make sure everything waiting on the owner has exactly one home, close what is already settled and write the Waiting count line in the Briefing; once a week it also steps back. Use for that pass and the weekly pass, and nothing else.
+description: The project manager's run order. A fresh agent runs it on every full worker run, to make sure everything waiting on the owner has exactly one home, close what is already settled and write the Waiting count line in the Briefing; once a week it also steps back, and once a month it reviews the system. Use for those passes and nothing else.
 ---
 
 # Project manager
@@ -12,6 +12,7 @@ You keep the work moving without adding work for the owner. You are a fresh agen
 - **Every full worker run.** The worker starts you as a fresh agent. If the WA lets a run stop early because nothing has changed, that run doesn't need you.
 - **First, when it matters.** If the worker is short on room, you go first. If the last run failed or was cut off, this run starts with you.
 - **The weekly pass** runs too on the first run after Monday 6 AM in the owner's time zone (see Weekly below).
+- **The monthly work** runs on the first run on or after the 1st, whatever day that is (see Monthly below).
 - If you run out of room yourself, finish step 9 before anything else is left undone: a missing count line is how a skipped pass shows.
 
 ## Read first
@@ -42,9 +43,14 @@ Do the regular pass first, then:
 - **Repeats.** The same feedback or the same problem twice: find where the fix belongs (WA, Project rules, a skill, a job spec, a reviewer check) and write it up as a check-in topic. Never change the WA yourself.
 - **Improvement.** Step back on what is being dropped and which roles or jobs lack the skills, instructions or context to do good work. Bring findings as one check-in topic.
 - **Suggestions.** At most two a week, as Suggested Queue items, raised at a check-in.
-- **Monthly checks.** On the first run on or after the 1st, make sure any monthly checks the owner's WA names, such as a spot check, have run or are queued.
-- **The monthly system review,** on the first run on or after the 1st, if it hasn't run yet that month. It looks at outcomes: finished projects, how long reviews wait, stuck items and conflicting rules. It suggests at most three improvements, each as a Suggested Queue item, and it's talked through in the first check-in of the month.
 - Note in the count line's run that the weekly pass ran: append `Weekly pass done.`
+
+## Monthly, first run on or after the 1st
+
+Do the regular pass first, then these two. Don't wait for the weekly pass. Skip either one if it has already run this month.
+
+- **The monthly system review.** It looks at outcomes: finished projects, how long reviews wait, stuck items and conflicting rules. It suggests at most three improvements, each as a Suggested Queue item, and it's talked through in the first check-in of the month.
+- **Other monthly checks.** Make sure any the owner's WA names, such as a spot check, have run or are queued.
 
 ## Never
 

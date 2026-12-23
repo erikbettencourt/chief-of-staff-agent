@@ -28,9 +28,9 @@ Say "move my Second Brain into Notion". The assistant follows these steps.
 
 An established setup can take on 2.0 without starting again. Nothing changes until its owner says yes.
 
-1. **Keep your names.** If your list is called Queue and its choices say something else, map them under Where things are in My rules.
-2. **Add only the missing fields.** Usually that's ID, Waiting on, Waits for, Look again, Handed over, Open, Changed and Changes. Notion's own page link can stand in for ID.
-3. **Fill them in for every open item,** then add the views beside your current lists.
-4. **Make a My rules page** from [templates/my-rules.md](../templates/my-rules.md), and move your own rules into it. Then a later update can't replace them.
+1. **Make a My rules page** from [templates/my-rules.md](../templates/my-rules.md), and move your own rules into it. Then a later update can't replace them.
+2. **Keep your names.** If your list is called Queue and its choices say something else, map them under Where things are in My rules.
+3. **Add only the missing fields.** Usually that's ID, Waiting on, Waits for, Look again, Handed over, Open, Changed and Changes. Notion's own page link can stand in for ID.
+4. **Fill them in for every open item,** then add the views beside your current lists.
 5. **Try both for a week.** Then switch the rules and drop the old lists. Keep a dated copy.
 6. **Point to your own copy of the skills.** If your rulebook links to files in this repo, a later update would change how your system works.

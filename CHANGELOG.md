@@ -31,7 +31,7 @@ Your own rules now have their own page, so you can take a later release without 
 - **How fresh the count line is.** Under about two hours is still fresh. If your rules let quiet runs stop early, a line from the last full run counts too.
 - **The order of your Inbox.** It's grouped by project, in the order things need doing. An order in your own rules still wins.
 - **Short Inbox items.** The project manager checks each one is a short phrase, and rewrites any that isn't.
-- **The monthly system review** is written into the project manager's skill, with at most three suggestions.
+- **The monthly system review** is written into the project manager's skill, with at most three suggestions. It runs on the first run on or after the 1st, apart from the weekly pass.
 - **Gone.** The weekly check for bloated skills.
 
 ## v2.0.0, Second Brain v2.0
