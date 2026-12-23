@@ -1,10 +1,12 @@
 # Changelog
 
-Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v2.0.0` will be Second Brain 2.0.
+Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v2.0.0` is Second Brain 2.0.
 
-## 2.0 (unreleased)
+## v2.0.0, Second Brain 2.0
 
 A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You need a paid Claude or ChatGPT account.
+
+**Not tested from start to finish yet.** The rules were tested on made-up files, but nobody has done a full setup on a real, empty workspace. The README lists what was and wasn't tested. [Second Brain 1.0](https://github.com/erikbettencourt/second-brain/tree/a535065f359ea7cd5fc44c9c02a4084094633108) is still there if you'd rather start with that.
 
 - **One list.** Every open item says who it's waiting on, what it waits for, when to look again and where to open it. To-dos, topics and counts are views of it.
 - **Choose where it lives.** We recommend a free Notion inbox with the writing in Google Sheets or a folder. Everything in Notion and everything on your computer also work, and files can move into Notion later.
@@ -17,12 +19,9 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - **Private details stay private.** They're kept out of anything public.
 - **The repo is now called Second Brain.** It was chief-of-staff-agent. The chief of staff is still the top role inside it, and old links redirect.
 - **Connectors are part of setup,** for chats and for the scheduled task, and setup ends with a test of both.
+- **Only finished topics get picked up.** Anything still being talked through is Discussing, and the worker never takes it.
 - **Gone.** The count line, the check-in counter, review status in two places and the System map.
 - **If you're on 1.0,** nothing changes. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved or changed. To upgrade, see [homes/notion.md](homes/notion.md).
-
-## 1.0 changes after v1.0.0
-
-- The worker never picks up half-discussed work. A new Queue status, Discussing, holds everything raised on a call until its topic is finished, and only then does it become Approved. A change to something already running goes at the top of its Feedback, marked CHANGE, and the worker rereads the item as it goes.
 
 ## v1.0.0, Second Brain 1.0
 

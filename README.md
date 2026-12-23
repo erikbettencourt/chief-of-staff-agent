@@ -24,6 +24,8 @@ You can start with the first and move into Notion later. The files are shaped fo
 
 ## Set it up
 
+**This version is new.** Nobody has tested the whole setup from start to finish yet, so expect a rough edge or two. [What's been tested](#whats-been-tested) has the details. If you'd rather use the older version, which runs on Claude Code and Notion, [download 1.0](https://github.com/erikbettencourt/second-brain/archive/a535065f359ea7cd5fc44c9c02a4084094633108.zip) and follow its README.
+
 1. [Download the setup files](https://github.com/erikbettencourt/second-brain/archive/refs/heads/main.zip) and unzip them. You don't need a GitHub account.
 2. Make a folder called Second Brain and put the unzipped folder inside it.
 3. Open the Claude or ChatGPT desktop app and give it the Second Brain folder.
