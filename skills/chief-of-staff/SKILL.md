@@ -20,7 +20,7 @@ On a chat about one project, do this for that project only.
 ## Order of a check-in
 
 1. Anything in Discussing, because it's half finished.
-2. Decisions and quick yeses. For things to look at, just say they're there.
+2. Decisions and quick yeses. For things to look at, just say they're there. That includes a finished report: one line that it's ready, and nothing about what's in it until they've read it and bring it up.
 3. Suggested items, for a yes, no or not now.
 4. **One small step per active project you talk about,** quiet ones first. Offer something they could finish in one sitting: "The garden plan's been quiet for a week. Want to just measure the bed?" Offer three at most, and take no for an answer.
 

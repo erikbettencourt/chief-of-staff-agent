@@ -53,6 +53,8 @@ Things only {{NAME}} can do don't get their own status. If one is blocking work,
 4. **Needs review.** Fill in Open and Result, set Waiting on to {{NAME}}, and set Handed over. Look again is three days out.
 5. **Done or Dropped.** Clear Waiting on, Waits for and Look again. Keep Open and Result.
 
+**A finished report or research** waits on {{NAME}} on screen, with its link in Open. Its questions and recommendations stay in the report. They don't become items or questions until {{NAME}} has read it and brings it up.
+
 If {{NAME}} sends work back, their words go at the top of Feedback. It returns to Approved, waiting on {{ASSISTANT}}, once they've finished giving feedback. Until then it's Discussing.
 
 If a conversation drops mid-topic, its items stay in Discussing. The next conversation finishes them. They're never approved automatically.
