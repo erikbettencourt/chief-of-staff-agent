@@ -5,14 +5,14 @@ description: One run of approved work in a Second Brain. Use for the hourly sche
 
 # Worker
 
-The owner isn't here. Don't ask them anything or wait for a reply. Read their Working Agreement, list rules and inbox rules first.
+The owner isn't here. Don't ask them anything or wait for a reply. Read their Working Agreement, My rules, list rules and inbox rules first.
 
 1. **Collect inbox answers** if they have an inbox.
 2. **Do the project manager's pass** (its own skill). It goes first so it still happens if you run out of room.
 3. **Nothing Ready?** Go to step 7. An empty run should be short.
 4. **Take each Ready item, oldest first.** Never take one in Discussing. For each:
    1. Read it again, then set it In progress with your start time.
-   2. Read its project, its requirements page if it has one, the project's rules, recent decisions and any earlier Feedback.
+   2. Read its project, its requirements page if it has one, its rules in My rules, recent decisions and any earlier Feedback.
    3. Do the work in clear steps. Before each one, check the item is still yours and look for changes, as the list rules say. Then update last seen.
    4. If the project has a requirements page or something like it, update it to match what was decided.
    5. Keep earlier versions where the owner can still open them.
@@ -25,4 +25,4 @@ If something is blocked, retry and try another route. Then write what you tried 
 
 If you can't finish, leave the item In progress and write down where you got to and where the draft is.
 
-Never approve anything new, change the Working Agreement or change a schedule.
+Never approve anything new, change the Working Agreement or change a schedule. Change My rules only when an approved item gives the exact rule.

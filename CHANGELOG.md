@@ -1,12 +1,24 @@
 # Changelog
 
-Releases are tagged `v` and three numbers, and titled Second Brain and the version. `v2.0.0` is Second Brain 2.0.
+Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and three numbers. Second Brain v2.0 is tagged `v2.0.0`.
 
-## v2.0.0, Second Brain 2.0
+## Unreleased
+
+Your own rules now have their own page, so you can take a later release without losing them.
+
+**Tested on made-up files only.** Making the files, adding a rule and taking a pretend update were tried in a folder. None of it has been tried in Notion or Google Sheets, and 2.0's setup still hasn't been tested from start to finish.
+
+- **A My rules page for everyone.** Setup puts your answers there, and any rule you state later goes there too. It has short instructions and a few made-up samples, marked so they're never followed.
+- **Your rules win.** When one disagrees with a shared rule, yours is the one that's followed.
+- **"Update my Second Brain."** It replaces only the shared rules. Anything the new release drops is listed first, and you can keep it as your own rule.
+- **Moved.** Project rules, Where things are, and your writing voice and approved lines are now part of My rules. The separate Project rules page is gone.
+- **If you're on 2.0,** the first update makes your My rules page from your old pages and checks it with you. You'll have two new blocks to paste.
+
+## v2.0.0, Second Brain v2.0
 
 A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You need a paid Claude or ChatGPT account.
 
-**Not tested from start to finish yet.** The rules were tested on made-up files, but nobody has done a full setup on a real, empty workspace. The README lists what was and wasn't tested. [Second Brain 1.0](https://github.com/erikbettencourt/second-brain/tree/a535065f359ea7cd5fc44c9c02a4084094633108) is still there if you'd rather start with that.
+**Not tested from start to finish yet.** The rules were tested on made-up files, but nobody has done a full setup on a real, empty workspace. The README lists what was and wasn't tested. [Second Brain v1.0](https://github.com/erikbettencourt/second-brain/tree/a535065f359ea7cd5fc44c9c02a4084094633108) is still there if you'd rather start with that.
 
 - **One list.** Every open item says who it's waiting on, what it waits for, when to look again and where to open it. To-dos, topics and counts are views of it.
 - **Choose where it lives.** We recommend a free Notion inbox with the writing in Google Sheets or a folder. Everything in Notion and everything on your computer also work, and files can move into Notion later.
@@ -23,7 +35,7 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - **Gone.** The count line, the check-in counter, review status in two places and the System map.
 - **If you're on 1.0,** you can stay on it. Your rulebook links to two skills in `.claude/skills/`, and those files haven't moved. Since 1.0 they've gained rules for unfinished topics and for changes to work that's already running. To upgrade, see [homes/notion.md](homes/notion.md).
 
-## v1.0.0, Second Brain 1.0
+## v1.0.0, Second Brain v1.0
 
 - Three reviewer checks. Every preview link is opened in a real browser before it reaches your Inbox. If you chose design work, contrast also covers illustrations people need to read, and sites are looked at with a dark mode browser extension on.
 - Two gates so nothing slips. The main worker runs the review itself, even when a helper built the work, and nothing reaches Needs review until that review has passed or reached its limit. At the wrap-up, every change you asked for goes into that Queue item's Feedback and the item returns to Approved.
@@ -34,7 +46,7 @@ A lighter version that works on Claude or ChatGPT and doesn't need GitHub. You n
 - The Working Agreement, worker prompt, project instructions and System map templates point to the two skills. Your own specifics stay in your Working Agreement and Project rules, so the skills work as they are.
 - Design checks are now optional. Setup asks whether you'll have Claude design or build things, which also tells you it can. The visual QA, accessibility and screenshot review rules are added only if you say yes.
 
-## v0.1.0, Second Brain 0.1
+## v0.1.0, Second Brain v0.1
 
 First release.
 

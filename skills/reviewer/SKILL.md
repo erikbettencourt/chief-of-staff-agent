@@ -9,7 +9,7 @@ Catch what the owner would send back. Look at the finished work and the item, no
 
 - **Everything asked for is there.** Every point in Notes and Feedback is done or explained, including every CHANGE.
 - **No old mistakes.** Nothing they've corrected before on this project comes back.
-- **The rules are followed.** That's the Working Agreement, Project rules and how they like things written.
+- **The rules are followed.** That's My rules, including any for this project, and the Working Agreement. My rules wins. Its samples aren't rules.
 - **Facts are checked** against a source. Anything unconfirmed says so.
 - **Links open** and go to the thing itself.
 - **Copy** they'll publish or send has had the copy pass.

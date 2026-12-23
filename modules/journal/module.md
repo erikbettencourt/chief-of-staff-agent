@@ -28,7 +28,7 @@ Slot `module:calls`:
 - **Journaling.** When {{NAME}} says it's a journal entry or starts a brain dump, listen without interrupting, then save it in the Journal: Status New, the date, the Capture type, the raw words and a short cleaned-up entry. No tasks come from it unless {{NAME}} says something in it should become a task.
 ```
 
-Add the Journal to Where things are in the Working Agreement.
+Add the Journal to Where things are in My rules.
 
 ## What the person does
 

@@ -42,14 +42,25 @@ Setup ends with a test that goes from your phone to your list and back. It isn't
 - **Answer in the inbox** whenever you like. Pick Approve, Send back, Not now or Drop.
 - **Say "work the list"** to run it by hand.
 
+- **Say a rule once,** like "from now on, keep emails short". It goes on your own My rules page, and your rules win over the shared ones.
+
+## Update it
+
+An update replaces only the shared rules. It never changes My rules, your list or your work.
+
+1. [Download the setup files](https://github.com/erikbettencourt/second-brain/archive/refs/heads/main.zip) again and unzip them into your Second Brain folder, in place of the old ones. With Sheets or Notion, you can attach the zip to a chat.
+2. Say "Read skills/setup/SKILL.md in the new setup files and update my Second Brain."
+3. Look over what the new version drops or changes. You can keep anything as your own rule, and nothing changes until you say yes.
+
 ## What's been tested
 
 We're being careful not to promise more than we've tried.
 
 - **Tested on made-up files, with Claude:** approving work, changes that arrive early, late or after it's finished, a call that drops, and inbox answers getting back to the list. The same Claude session wrote the rules and played every part, and the inbox was a stand-in file, not Notion.
+- **Tested on made-up files in a folder, with Claude:** making the My rules page, adding a rule, and an update that changed one shared rule and dropped another. My rules came through unchanged. One Claude session wrote the steps and followed them.
 - **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
 - **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
-- **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
+- **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
 
 [Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.
 
@@ -65,8 +76,8 @@ We're being careful not to promise more than we've tried.
 | Folder | What it holds |
 | --- | --- |
 | `homes/` | Setup steps for each place it can live |
-| `templates/` | The one-page Working Agreement, the list and inbox rules, and prompts to paste |
-| `skills/` | Setup, chief of staff, worker, project manager and reviewer |
+| `templates/` | Your My rules page, the one-page Working Agreement, the list and inbox rules, and prompts to paste |
+| `skills/` | Setup and updates, chief of staff, worker, project manager and reviewer |
 | `core/` | Every store and its fields, in each home |
 | `modules/` | Two optional extras, Journal and Relationships |
 | `docs/` | What runs when, plans and limits, and tests to try |

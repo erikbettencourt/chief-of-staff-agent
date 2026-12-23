@@ -54,7 +54,7 @@ Slot `module:check-in`:
 - **Outreach, light touch.** Contact is logged automatically where it's clear: when {{NAME}} mentions talking to, seeing or texting someone, when Claude drafts a message for a named person, and from new notes and Journal entries (read only). Log it in Outreach and set Last reached out. Every two weeks, at the end of a check-in, ask "Have you reached out to [name]?" about up to three people whose cadence has come round with nothing logged, one at a time, and wait for the answer. Yes: ask a couple of questions about how it went or what's planned, then update their row. No: ask whether they'd like a reminder, and offer to add it to their to-do app. Between asks, say nothing about outreach. {{NAME}} can skip, hold, move or drop anyone with a word. Skip anyone with Status Natural, No cadence or On hold. Never message anyone.
 ```
 
-Add both to Where things are in the Working Agreement.
+Add both to Where things are in My rules.
 
 ## What the person does
 
