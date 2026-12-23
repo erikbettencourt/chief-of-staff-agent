@@ -69,7 +69,7 @@ A question for {{NAME}} is checked before it goes on the list, whoever writes it
    - **Unclear, or two answers disagree.** Ask once, and quote the earlier answer.
 3. **Write a check note** at the end of the question, with the real time: `Checked 2027-01-08 14:10: garden plan decisions, and "raised beds" in decisions and notes. Nothing settles it.`
 
-**Keep the question on its list item,** in Waits for, with its check note. The briefing is rewritten every run, so a question that's only there gets lost.
+**Keep the question on its list item,** in Waits for, with its check note. The briefing is rewritten every run, so a question that's only there gets lost. If the item is being worked on or closed, give the question its own item, because Waits for gets overwritten or cleared.
 
 **No check note?** Write `Not checked yet` on it. It stays on the list and still counts, but nobody asks it, in a chat or the inbox, until it's been checked. Never drop it for that.
 
