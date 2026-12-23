@@ -52,6 +52,8 @@ Do the regular pass first, then these two. Don't wait for the weekly pass. Skip 
 - **The monthly system review.** It looks at outcomes: finished projects, how long reviews wait, stuck items and conflicting rules. It suggests at most three improvements, each as a Suggested Queue item, and it's talked through in the first check-in of the month.
 - **Other monthly checks.** Make sure any the owner's WA names, such as a spot check, have run or are queued.
 
+Note the date in the Briefing when each one is done, and keep that note until next month.
+
 ## Never
 
 Create Approved items, change the WA, Project rules or any scheduled task, act on Call Notes, message anyone, or close an item that isn't clearly settled.
