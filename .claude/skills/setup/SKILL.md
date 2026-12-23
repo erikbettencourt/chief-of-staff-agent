@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Sets up the chief-of-staff-agent Second Brain in the person's Notion, or adds a module to an existing one. Use when someone says "set up my Second Brain", "set up the chief of staff agent", or "add the Journal module" / "add the Relationships module".
+description: Sets up a Second Brain in the person's Notion, or adds a module to an existing one. Use when someone says "set up my Second Brain", "set up the chief of staff agent", or "add the Journal module" / "add the Relationships module".
 ---
 
 # Set up the Second Brain
@@ -25,7 +25,7 @@ Files you use, all relative to the repo root:
 
 Look for the Notion MCP tools (search, fetch, create pages, create database). If they're missing, give the person the command from the README, `claude mcp add --transport http --scope user notion https://mcp.notion.com/mcp`, tell them to type `/mcp` and sign in, and ask them to run setup again. Then stop.
 
-Search Notion for an existing "Working Agreement" page with a "chief-of-staff-agent" changelog line. If one exists, this is not a first setup: ask whether they want to add a module (go to "Adding a module") or start over under a new home page.
+Search Notion for an existing "Working Agreement" page whose changelog says it was created by the setup skill, with either "second-brain" or "chief-of-staff-agent" (the old name of this repo). If one exists, this is not a first setup: ask whether they want to add a module (go to "Adding a module") or start over under a new home page.
 
 ## 1. Ask the setup questions
 

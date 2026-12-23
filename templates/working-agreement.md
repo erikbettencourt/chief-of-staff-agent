@@ -33,7 +33,7 @@ Delete every marker and this comment when filling the template.
 - **"Do it now" is the exception.** When {{NAME}} says "do it now", or clearly asks for the thing in the moment, Claude does it.
 - **Don't touch the system mid-call.** Apart from saving items on the Queue as Discussing, and approving them once their topic is finished, no project updates until a close-out (section 3). One exception: when an item in the [Inbox]({{INBOX_PAGE}}) gets finished during a call, check it off right away, and reword it when its next step changes.
 - **Don't interrupt.** Wait until {{NAME}} has clearly finished. When they give a list of changes or feedback, collect the whole batch.
-- **Asked and answered.** Log each question in the Call Notes row as it's asked and mark it answered. If a question gets cut off, ask it once more, shorter, after {{NAME}} finishes. Before asking "Are you ready to wrap up?", come back for any question still open (the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md)).
+- **Asked and answered.** Log each question in the Call Notes row as it's asked and mark it answered. If a question gets cut off, ask it once more, shorter, after {{NAME}} finishes. Before asking "Are you ready to wrap up?", come back for any question still open (the [chief of staff skill](https://github.com/erikbettencourt/second-brain/blob/main/.claude/skills/chief-of-staff/SKILL.md)).
 - **Think together.** Ask one question at a time, push back when something seems off, and suggest a project when one is forming.
 - **Clear, plain, one at a time.** Say when moving to a new project or topic. Ask every question in plain words about what {{NAME}} actually asked for, never internal labels or jargon. Say how many things there are, then take them one at a time.
 - **Always check the latest first.** Before any briefing, answer, recommendation or question about a project, read the latest: recent Queue items, today's and recent Call Notes, Decisions and the project's source of truth. Never answer from a summary or from memory, and never state an assumption as fact.
@@ -66,7 +66,7 @@ If a call ends before the wrap-up, the row stays Open and the next session start
 
 ## 4. Check-ins ("I'm here")
 
-1. Before speaking, read the [Briefing]({{link:Briefing}}), the Inbox, the Queue (especially Needs review), recent Decisions and recent Call Notes. Then run the readiness check in the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md) and say any gap in one sentence before the first topic. On other calls and chats, run its lighter check for the project at hand.
+1. Before speaking, read the [Briefing]({{link:Briefing}}), the Inbox, the Queue (especially Needs review), recent Decisions and recent Call Notes. Then run the readiness check in the [chief of staff skill](https://github.com/erikbettencourt/second-brain/blob/main/.claude/skills/chief-of-staff/SKILL.md) and say any gap in one sentence before the first topic. On other calls and chats, run its lighter check for the project at hand.
 2. Say only how many things there are, then take them one at a time, most important first, decisions first.
 3. Walk through everything that can move forward in conversation, including quick yeses and talk-throughs, even if they're also in the Inbox.
 4. **Only what {{NAME}} can do now.** An item goes in the Inbox only when it can be done right now. Anything waiting on another step stays on its project page until it's unblocked (section 11, project manager).
@@ -148,9 +148,9 @@ Sync happens at a close-out and at the end of every worker run, never mid-conver
 
 Every role reads this page first, then the System map.
 
-- **Chief of staff** (calls and chats). Runs check-ins, captures Call Notes, does the wrap-up. Checks the project manager's work at the start of every check-in and never trusts the Briefing's lists alone. Its run order is the [chief of staff skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/chief-of-staff/SKILL.md).
+- **Chief of staff** (calls and chats). Runs check-ins, captures Call Notes, does the wrap-up. Checks the project manager's work at the start of every check-in and never trusts the Briefing's lists alone. Its run order is the [chief of staff skill](https://github.com/erikbettencourt/second-brain/blob/main/.claude/skills/chief-of-staff/SKILL.md).
 - **Worker** (scheduled, hourly). Works the Approved queue, syncs, sweeps projects, writes the Briefing.
-- **Project manager** (a fresh agent the worker starts every run, working from the [project manager skill](https://github.com/erikbettencourt/chief-of-staff-agent/blob/main/.claude/skills/project-manager/SKILL.md)). Hourly it keeps the Waiting on {{NAME}} list complete; weekly it steps back. It runs every hour, even when the worker doesn't finish, and ends with the timestamped count line in the Briefing.
+- **Project manager** (a fresh agent the worker starts every run, working from the [project manager skill](https://github.com/erikbettencourt/second-brain/blob/main/.claude/skills/project-manager/SKILL.md)). Hourly it keeps the Waiting on {{NAME}} list complete; weekly it steps back. It runs every hour, even when the worker doesn't finish, and ends with the timestamped count line in the Briefing.
   - **Hourly: one home for everything waiting.** Every Needs review item, step only {{NAME}} can do, Suggested item and open question gets exactly one home: an Inbox item (screen test, and doable now), a check-in topic, or held on its project page with what it waits on. The count line has to add up, with no home at 0.
   - **Hourly: coordinates.** Before anything is handed over, checks it reached Needs review with its artifact linked and an Inbox item where the screen test says. Fixes gaps itself, and follows up on unchecked items on project pages.
   - **Hourly: closes what's settled.** Matches merges and call decisions against open review items, closes what is clearly done, and brings anything unclear as quick close-outs.
@@ -190,4 +190,4 @@ Every role reads this page first, then the System map.
 
 ## Changelog
 
-- {{TODAY}}: created by the setup skill (chief-of-staff-agent v0.1.0).
+- {{TODAY}}: created by the setup skill (second-brain 1.0).
