@@ -53,9 +53,43 @@ Things only {{NAME}} can do don't get their own status. If one is blocking work,
 4. **Needs review.** Fill in Open and Result, set Waiting on to {{NAME}}, and set Handed over. Look again is three days out.
 5. **Done or Dropped.** Clear Waiting on, Waits for and Look again. Keep Open and Result.
 
+**A finished report or research** waits on {{NAME}} on screen, with its link in Open. Its questions and recommendations stay in the report. They don't become items or questions until {{NAME}} has read it and brings it up.
+
 If {{NAME}} sends work back, their words go at the top of Feedback. It returns to Approved, waiting on {{ASSISTANT}}, once they've finished giving feedback. Until then it's Discussing.
 
 If a conversation drops mid-topic, its items stay in Discussing. The next conversation finishes them. They're never approved automatically.
+
+## Checking a question
+
+A question for {{NAME}} is checked before it goes on the list, whoever writes it.
+
+1. **Look in two places.** Read every decision on that project, whatever its date. Then search all decisions and notes for the topic's own words, because some aren't linked to the project. Never read the whole history.
+2. **Sort what you find.**
+   - **Answered.** Don't ask. Use the answer.
+   - **Partly answered.** Ask only the part that's left, and say what's already decided.
+   - **Nothing found.** It's a real question, so ask it.
+   - **Unclear, or two answers disagree.** Ask once, and quote the earlier answer.
+3. **Write a check note** at the end of the question, with the real time: `Checked 2027-01-08 14:10: garden plan decisions, and "raised beds" in decisions and notes. Nothing settles it.`
+
+**Keep the question on its list item,** in Waits for, with its check note. The briefing is rewritten every run, so a question that's only there gets lost. If the item is being worked on or closed, give the question its own item, because Waits for gets overwritten or cleared.
+
+**No check note?** Write `Not checked yet` on it. It stays on the list and still counts, but nobody asks it, in a chat or the inbox, until it's been checked. Never drop it for that.
+
+**Check again only when something's new.** That's when the project has a decision or note newer than the check note, or a newer one anywhere uses the topic's words. Dates often have no time, so the same day counts as newer.
+
+**An answer closes the question everywhere,** in the same conversation. Take it off the list item, the briefing, the inbox and the page it came from.
+
+## Checking a recommendation
+
+Whoever writes a recommendation checks it before {{NAME}} hears it, reports included.
+
+1. **Open the real thing.** Look at the file, page or rule it would change. Don't go by a summary or by memory.
+2. **Look for an earlier answer,** the same way as for a question.
+3. **Drop it** if it's already covered, already settled with nothing new, or asks for nothing.
+4. **Write it with three facts:** what exists today, what would change and what {{NAME}} would notice.
+5. **Add a check note,** as for a question.
+
+**No check note?** It's held, and nobody raises it until it's been checked.
 
 ## Changing something already approved
 

@@ -60,7 +60,8 @@ We're being careful not to promise more than we've tried.
 - **Tested with a fresh Claude session:** it read a filled-in example, followed the person's rules over the shared ones, ignored the samples and knew where a new rule goes. It didn't run setup or an update.
 - **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
 - **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
-- **Added after testing:** the wording for short to-dos and grouping, two reviewer checks, the safety rule lines, and the changes to the two 1.0 skills. They were read through, not run.
+- **Added after testing:** the wording for short to-dos and grouping, two reviewer checks, the safety rule lines, the changes to the two 1.0 skills, and the rule about vetting recommendations. They were read through, not run.
+- **Tested on made-up files, with a fresh Claude session:** checking questions against past decisions. Two that were already settled came off, including one settled months earlier in a decision with no project on it. One was cut down to the part still open, one was kept with both earlier answers quoted, and two real ones stayed, including one marked Not checked yet. That was the project manager's pass. The check before a check-in was run once, by another session. It found a gap with same-day decisions, and that's fixed.
 - **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.
 
 [Test it yourself](docs/try-it.md) has short steps for each. [Plans and limits](docs/plans-and-limits.md) shows what we checked and where it came from.

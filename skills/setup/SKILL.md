@@ -52,7 +52,7 @@ If they don't use the Notion inbox, recommend connecting a to-do app (`homes/loc
 
 Run the write test on their home's page, in a chat and once from the scheduled task. **Don't say it's ready until both pass.** Then remove the test items. If scheduling isn't available, say so and show them "work the list".
 
-Finish with one short message: what was built, anything that failed, that they can add a rule of their own just by saying it, and "say I'm here whenever you're ready".
+Finish with one short message: that it's ready, anything that failed, that they can add a rule of their own just by saying it, and "say I'm here whenever you're ready".
 
 ## Updating
 
@@ -66,7 +66,7 @@ An update replaces the shared rules and nothing else. My rules, the list and eve
 6. **Stop the schedule and save a dated copy** of My rules and the shared rules, outside the places a run reads.
 7. **Add the rules they're keeping** to My rules, like any rule they state. Then replace the shared rules with the new ones, filled in from My rules. Put each installed module's rules back at its markers. Remove shared pages the release no longer has. Leave the briefing alone. In a folder, make `AGENTS.md` match `core/stores.md`. If the changelog adds a field to a store, add it empty.
 8. **Check it.** My rules has to match its copy word for word, apart from rules they just chose to keep. No double braces are left.
-9. **Hand over.** If the two pasted blocks changed, give them the new ones, one at a time. Turn the schedule back on, and say in a sentence what changed.
+9. **Hand over.** If the two pasted blocks changed, give them the new ones, one at a time. Turn the schedule back on, and say in a sentence that it's done.
 
 ## Adding a module
 

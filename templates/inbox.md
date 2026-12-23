@@ -11,7 +11,7 @@ If the list itself lives in Notion, skip this page. The Waiting on {{NAME}} view
 | What I need | One short phrase, named the way the list names a task |
 | Ref | The item's ID. Empty means the row is free. |
 | Where | On screen or By voice |
-| Details | Enough to answer without looking anything up: the options, why it matters, a suggestion |
+| Details | Enough to answer without looking anything up: the options, why it matters, a suggestion. For a report, just say it's ready to read. |
 | Open | The link to look at |
 | Handed over | Copied from the item, so an answer can't be taken for a newer version |
 | Answer | {{NAME}} picks one: Approve, Send back, Answered, Not now or Drop |
