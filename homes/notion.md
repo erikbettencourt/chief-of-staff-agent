@@ -21,7 +21,7 @@ Say "move my Second Brain into Notion". The assistant follows these steps.
 3. **Copy projects first,** so items can link to them. Then the list, decisions, notes and finished work. IDs stay the same. If Open holds a file path, put the file's contents on a Finished work page and link Open to that, because the Notion field only takes web links.
 4. **Bring open items and the last month.** Older closed items can stay in the copy. Every line you move uses space.
 5. **Check it.** Count the items in each status on both sides. Then compare five of them field by field, including one with a CHANGE.
-6. **Copy My rules as it is, and the shared rules.** Update Where things are and the home line in My rules, and update both pasted prompts to point to Notion.
+6. **Copy My rules and the shared rules.** Then point them to Notion: Where things are and the home line in My rules, the My rules location in the Working Agreement, and both pasted prompts.
 7. **Run the write test,** then turn the schedule back on. Mark the old copy "moved", so nothing writes to it.
 
 ## Adding this to a Second Brain you already have

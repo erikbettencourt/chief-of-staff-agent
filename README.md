@@ -41,7 +41,6 @@ Setup ends with a test that goes from your phone to your list and back. It isn't
 - **Say "I'm here"** for a check-in. It tells you what moved, then takes things one at a time.
 - **Answer in the inbox** whenever you like. Pick Approve, Send back, Not now or Drop.
 - **Say "work the list"** to run it by hand.
-
 - **Say a rule once,** like "from now on, keep emails short". It goes on your own My rules page, and your rules win over the shared ones.
 
 ## Update it
@@ -58,6 +57,7 @@ We're being careful not to promise more than we've tried.
 
 - **Tested on made-up files, with Claude:** approving work, changes that arrive early, late or after it's finished, a call that drops, and inbox answers getting back to the list. The same Claude session wrote the rules and played every part, and the inbox was a stand-in file, not Notion.
 - **Tested on made-up files in a folder, with Claude:** making the My rules page, adding a rule, and an update that changed one shared rule and dropped another. My rules came through unchanged. One Claude session wrote the steps and followed them.
+- **Tested with a fresh Claude session:** it read a filled-in example, followed the person's rules over the shared ones, ignored the samples and knew where a new rule goes. It didn't run setup or an update.
 - **Tested by hand in a chat, with Claude:** adding, changing and clearing a row in Google Sheets.
 - **Changed after testing:** a review found gaps in the inbox and change rules. Those rules were rewritten and tested again the same way. The weekly pass and setup questions haven't been run.
 - **Not tested yet:** setup from start to finish, the inbox on a real free Notion workspace, My rules and updates in Notion or Google Sheets, scheduled runs on this version, a Google Sheets inbox, anything on ChatGPT, and any to-do app.

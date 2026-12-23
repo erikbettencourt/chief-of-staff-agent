@@ -6,7 +6,7 @@ Releases are titled Second Brain, then `v` and two numbers. Tags are `v` and thr
 
 Your own rules now have their own page, so you can take a later release without losing them.
 
-**Tested on made-up files only.** Making the files, adding a rule and taking a pretend update were tried in a folder. None of it has been tried in Notion or Google Sheets, and 2.0's setup still hasn't been tested from start to finish.
+**Tested on made-up files only.** Making the files, adding a rule and taking a pretend update were tried in a folder. A fresh Claude session read a filled-in example and followed the right rules, but it didn't run setup or an update. None of it has been tried in Notion or Google Sheets, and 2.0's setup still hasn't been tested from start to finish.
 
 - **A My rules page for everyone.** Setup puts your answers there, and any rule you state later goes there too. It has short instructions and a few made-up samples, marked so they're never followed.
 - **Your rules win.** When one disagrees with a shared rule, yours is the one that's followed.

@@ -36,7 +36,7 @@ Open the page for their choice: `homes/notion-inbox.md` (recommended), `homes/no
    - ASSISTANT is Claude or ChatGPT. QUIET_DAYS is 7 unless they said otherwise.
    - HOME_MAP is one line per store with its path, tab or link.
 4. **Copy the shared rules.** That's every other file in `templates/` and each skill except this one.
-   - Fill in names and links from My rules. VERSION is the top heading in `CHANGELOG.md`.
+   - Fill in names and links from My rules. VERSION is the first `##` heading in `CHANGELOG.md`.
    - Drop the other comments, but keep every `module:` marker. Adding a module later needs them.
 5. **Add their projects.** Picks are Active with their small step as Next step. The rest are Ideas.
 6. **Add one item per pick.** If the step is yours to do and they said yes, it's Approved. If it's theirs, leave it as the project's next step.
@@ -58,13 +58,13 @@ Finish with one short message: what was built, anything that failed, that they c
 
 An update replaces the shared rules and nothing else. My rules, the list and everything they've made stay as they are.
 
-1. **Check the version.** Compare "Shared rules from" in their Working Agreement with the top heading in the new `CHANGELOG.md`. If it's the same release, say so and stop. No such line means 2.0. Unreleased files can always be compared.
+1. **Check the version.** Compare "Shared rules from" in their Working Agreement with the first `##` heading in the new `CHANGELOG.md`. If it's the same release, say so and stop. No such line means 2.0. Unreleased files can always be compared.
 2. **Make My rules if there isn't one.** Setups from 2.0 don't have it. Fill it in from their old pages: their answers, any rules they added, Where things are, Project rules, and the voice notes and lines in the copy pass. Read it back and get a yes.
 3. **Compare before you write.** Read each shared page they have beside the new one, rule by rule.
-4. **Show what would go first.** Quote every rule that's on their pages and not in the new ones, even small ones. If one only moved, say where. If the changelog doesn't mention it, say they may have added it themselves. Then sum up what's changed and new, and name any new or changed rule that disagrees with one of theirs. Theirs still wins.
-5. **Ask which they want to keep,** then whether to go ahead. Each one they keep is added to My rules like any rule they state. Change nothing without a yes.
+4. **Show what would go first.** Quote every rule that's on their pages and not in the new ones, even small ones. Skip filled-in answers and installed modules' rules, because step 7 puts them back. If one only moved, say where. If the changelog doesn't mention it, say they may have added it themselves. Then sum up what's changed and new, and name any new or changed rule that disagrees with one of theirs. Theirs still wins.
+5. **Ask which they want to keep,** then whether to go ahead. Change nothing without a yes.
 6. **Stop the schedule and save a dated copy** of My rules and the shared rules, outside the places a run reads.
-7. **Replace the shared rules** with the new ones, filled in from My rules. Put each installed module's rules back at its markers. Remove shared pages the release no longer has. Leave the briefing alone. If the changelog adds a field to a store, add it empty.
+7. **Add the rules they're keeping** to My rules, like any rule they state. Then replace the shared rules with the new ones, filled in from My rules. Put each installed module's rules back at its markers. Remove shared pages the release no longer has. Leave the briefing alone. In a folder, make `AGENTS.md` match `core/stores.md`. If the changelog adds a field to a store, add it empty.
 8. **Check it.** My rules has to match its copy word for word, apart from rules they just chose to keep. No double braces are left.
 9. **Hand over.** If the two pasted blocks changed, give them the new ones, one at a time. Turn the schedule back on, and say in a sentence what changed.
 

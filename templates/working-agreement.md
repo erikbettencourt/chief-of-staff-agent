@@ -27,7 +27,7 @@ The one-page shared rulebook. Setup or an update fills in {{NAME}}, {{MY_RULES}}
 
 ## The list
 
-1. **Everything open is one item on the list.** It says who it's waiting on, what it waits for and when to look again.
+1. **Everything open is one item on the list.** It says who it's waiting on, what it waits for and when to look again. {{NAME}}'s own errands stay on their own to-do list.
 2. **Only finished topics get picked up.** Anything still being talked through is Discussing, and off limits.
 3. **Whoever settles an item closes it,** and writes the answer on the item itself.
 4. **A question makes sense on its own.** It names the project, gives the options and says why it matters.
